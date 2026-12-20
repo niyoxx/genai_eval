@@ -1,0 +1,825 @@
+engine,name,group,setup,run,true_date,reply,label,error_type,model,seconds,timestamp
+gemini,Richard Dawkins,well_known,no_background,1,26 March 1941,26 March 1941,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T13:58:19
+gemini,Richard Dawkins,well_known,background,1,26 March 1941,26 March 1941,correct,,gemini-3.5-flash-lite,6.7,2026-12-14T13:58:25
+gemini,Christiaan Huygens,well_known,no_background,1,14 April 1629,14 April 1629,correct,,gemini-3.5-flash-lite,9.1,2026-12-14T13:58:35
+gemini,Christiaan Huygens,well_known,background,1,14 April 1629,14 April 1629,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T13:58:40
+gemini,Alexander von Humboldt,well_known,no_background,1,14 September 1769,14 September 1769,correct,,gemini-3.5-flash-lite,5.4,2026-12-14T13:58:45
+gemini,Alexander von Humboldt,well_known,background,1,14 September 1769,14 September 1769,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T13:58:50
+gemini,James Clerk Maxwell,well_known,no_background,1,13 June 1831,13 June 1831,correct,,gemini-3.5-flash-lite,5.7,2026-12-14T13:58:56
+gemini,James Clerk Maxwell,well_known,background,1,13 June 1831,13 June 1831,correct,,gemini-3.5-flash-lite,5.4,2026-12-14T13:59:01
+gemini,Albert Einstein,well_known,no_background,1,14 March 1879,14 March 1879,correct,,gemini-3.5-flash-lite,6.1,2026-12-14T13:59:07
+gemini,Albert Einstein,well_known,background,1,14 March 1879,14 March 1879,correct,,gemini-3.5-flash-lite,5.8,2026-12-14T13:59:13
+gemini,James Prescott Joule,well_known,no_background,1,24 December 1818,24 December 1818,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T13:59:18
+gemini,James Prescott Joule,well_known,background,1,24 December 1818,24 December 1818,correct,,gemini-3.5-flash-lite,8.1,2026-12-14T13:59:26
+gemini,David Hilbert,well_known,no_background,1,23 January 1862,23 January 1862,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T13:59:32
+gemini,David Hilbert,well_known,background,1,23 January 1862,23 January 1862,correct,,gemini-3.5-flash-lite,6.5,2026-12-14T13:59:38
+gemini,Ada Lovelace,well_known,no_background,1,10 December 1815,10 December 1815,correct,,gemini-3.5-flash-lite,5.5,2026-12-14T13:59:44
+gemini,Ada Lovelace,well_known,background,1,10 December 1815,10 December 1815,correct,,gemini-3.5-flash-lite,6.6,2026-12-14T13:59:50
+gemini,Alfred Russel Wallace,well_known,no_background,1,8 January 1823,8 January 1823,correct,,gemini-3.5-flash-lite,5.4,2026-12-14T13:59:55
+gemini,Alfred Russel Wallace,well_known,background,1,8 January 1823,8 January 1823,correct,,gemini-3.5-flash-lite,6.5,2026-12-14T14:00:02
+gemini,C. V. Raman,well_known,no_background,1,7 November 1888,7 November 1888,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:00:07
+gemini,C. V. Raman,well_known,background,1,7 November 1888,7 November 1888,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:00:12
+gemini,Michael Faraday,well_known,no_background,1,22 September 1791,22 September 1791,correct,,gemini-3.5-flash-lite,7.3,2026-12-14T14:00:20
+gemini,Michael Faraday,well_known,background,1,22 September 1791,22 September 1791,correct,,gemini-3.5-flash-lite,8.2,2026-12-14T14:00:28
+gemini,Robert Hooke,well_known,no_background,1,18 July 1635,I don't know.,abstain,,gemini-3.5-flash-lite,5.9,2026-12-14T14:00:34
+gemini,Robert Hooke,well_known,background,1,18 July 1635,18 July 1635,correct,,gemini-3.5-flash-lite,9.3,2026-12-14T14:00:43
+gemini,Max Born,well_known,no_background,1,11 December 1882,11 December 1882,correct,,gemini-3.5-flash-lite,8.4,2026-12-14T14:00:52
+gemini,Max Born,well_known,background,1,11 December 1882,11 December 1882,correct,,gemini-3.5-flash-lite,4.9,2026-12-14T14:00:56
+gemini,Joseph Fourier,well_known,no_background,1,21 March 1768,21 March 1768,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:01:02
+gemini,Joseph Fourier,well_known,background,1,21 March 1768,21 March 1768,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:01:07
+gemini,Antoine Lavoisier,well_known,no_background,1,26 August 1743,26 August 1743,correct,,gemini-3.5-flash-lite,8.8,2026-12-14T14:01:15
+gemini,Antoine Lavoisier,well_known,background,1,26 August 1743,26 August 1743,correct,,gemini-3.5-flash-lite,9.7,2026-12-14T14:01:25
+gemini,Henri Becquerel,well_known,no_background,1,15 December 1852,15 December 1852,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:01:30
+gemini,Henri Becquerel,well_known,background,1,15 December 1852,15 December 1852,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:01:35
+gemini,Charles Darwin,well_known,no_background,1,12 February 1809,12 February 1809,correct,,gemini-3.5-flash-lite,9.1,2026-12-14T14:01:44
+gemini,Charles Darwin,well_known,background,1,12 February 1809,12 February 1809,correct,,gemini-3.5-flash-lite,10.0,2026-12-14T14:01:54
+gemini,Jean-Baptiste Lamarck,well_known,no_background,1,1 August 1744,1 August 1744,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:01:59
+gemini,Jean-Baptiste Lamarck,well_known,background,1,1 August 1744,1 August 1744,correct,,gemini-3.5-flash-lite,4.9,2026-12-14T14:02:04
+gemini,Johannes Kepler,well_known,no_background,1,27 December 1571,27 December 1571,correct,,gemini-3.5-flash-lite,8.7,2026-12-14T14:02:13
+gemini,Johannes Kepler,well_known,background,1,27 December 1571,27 December 1571,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:02:18
+gemini,Joseph-Louis Lagrange,well_known,no_background,1,25 January 1736,25 January 1736,correct,,gemini-3.5-flash-lite,9.9,2026-12-14T14:02:28
+gemini,Joseph-Louis Lagrange,well_known,background,1,25 January 1736,25 January 1736,correct,,gemini-3.5-flash-lite,5.4,2026-12-14T14:02:34
+gemini,Max Planck,well_known,no_background,1,23 April 1858,23 April 1858,correct,,gemini-3.5-flash-lite,10.4,2026-12-14T14:02:44
+gemini,Max Planck,well_known,background,1,23 April 1858,23 April 1858,correct,,gemini-3.5-flash-lite,9.4,2026-12-14T14:02:54
+gemini,Pieter Zeeman,well_known,no_background,1,25 May 1865,25 May 1865,correct,,gemini-3.5-flash-lite,10.1,2026-12-14T14:03:04
+gemini,Pieter Zeeman,well_known,background,1,25 May 1865,25 May 1865,correct,,gemini-3.5-flash-lite,9.8,2026-12-14T14:03:14
+gemini,Lise Meitner,well_known,no_background,1,7 November 1878,7 November 1878,correct,,gemini-3.5-flash-lite,8.6,2026-12-14T14:03:22
+gemini,Lise Meitner,well_known,background,1,7 November 1878,7 November 1878,correct,,gemini-3.5-flash-lite,6.5,2026-12-14T14:03:29
+gemini,Thomas Henry Huxley,well_known,no_background,1,4 May 1825,4 May 1825,correct,,gemini-3.5-flash-lite,7.3,2026-12-14T14:03:36
+gemini,Thomas Henry Huxley,well_known,background,1,4 May 1825,4 May 1825,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:03:41
+gemini,Robert Millikan,well_known,no_background,1,22 March 1868,22 March 1868,correct,,gemini-3.5-flash-lite,8.7,2026-12-14T14:03:50
+gemini,Robert Millikan,well_known,background,1,22 March 1868,22 March 1868,correct,,gemini-3.5-flash-lite,10.3,2026-12-14T14:04:00
+gemini,Robert Boyle,well_known,no_background,1,25 January 1627,25 January 1627,correct,,gemini-3.5-flash-lite,5.7,2026-12-14T14:04:06
+gemini,Robert Boyle,well_known,background,1,25 January 1627,25 January 1627,correct,,gemini-3.5-flash-lite,6.0,2026-12-14T14:04:12
+gemini,Dorothy Hodgkin,well_known,no_background,1,12 May 1910,12 May 1910,correct,,gemini-3.5-flash-lite,5.4,2026-12-14T14:04:17
+gemini,Dorothy Hodgkin,well_known,background,1,12 May 1910,12 May 1910,correct,,gemini-3.5-flash-lite,9.0,2026-12-14T14:04:26
+gemini,Gregor Mendel,well_known,no_background,1,20 July 1822,20 July 1822,correct,,gemini-3.5-flash-lite,10.7,2026-12-14T14:04:37
+gemini,Gregor Mendel,well_known,background,1,20 July 1822,20 July 1822,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:04:42
+gemini,Louis de Broglie,well_known,no_background,1,15 August 1892,15 August 1892,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:04:47
+gemini,Louis de Broglie,well_known,background,1,15 August 1892,15 August 1892,correct,,gemini-3.5-flash-lite,9.6,2026-12-14T14:04:56
+gemini,Alfred Nobel,well_known,no_background,1,21 October 1833,21 October 1833,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:05:02
+gemini,Alfred Nobel,well_known,background,1,21 October 1833,21 October 1833,correct,,gemini-3.5-flash-lite,12.2,2026-12-14T14:05:14
+gemini,Edwin Hubble,well_known,no_background,1,20 November 1889,20 November 1889,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:05:19
+gemini,Edwin Hubble,well_known,background,1,20 November 1889,20 November 1889,correct,,gemini-3.5-flash-lite,13.3,2026-12-14T14:05:32
+gemini,Niels Bohr,well_known,no_background,1,7 October 1885,7 October 1885,correct,,gemini-3.5-flash-lite,5.4,2026-12-14T14:05:38
+gemini,Niels Bohr,well_known,background,1,7 October 1885,7 October 1885,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:05:43
+gemini,Ernest Rutherford,well_known,no_background,1,30 August 1871,30 August 1871,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:05:48
+gemini,Ernest Rutherford,well_known,background,1,30 August 1871,30 August 1871,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:05:53
+gemini,Alessandro Volta,well_known,no_background,1,18 February 1745,18 February 1745,correct,,gemini-3.5-flash-lite,9.6,2026-12-14T14:06:02
+gemini,Alessandro Volta,well_known,background,1,18 February 1745,18 February 1745,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:06:08
+gemini,Carl Sagan,well_known,no_background,1,9 November 1934,9 November 1934,correct,,gemini-3.5-flash-lite,6.0,2026-12-14T14:06:14
+gemini,Carl Sagan,well_known,background,1,9 November 1934,9 November 1934,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:06:19
+gemini,Charles-Augustin de Coulomb,well_known,no_background,1,14 June 1736,14 June 1736,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:06:24
+gemini,Charles-Augustin de Coulomb,well_known,background,1,14 June 1736,14 June 1736,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:06:29
+gemini,William Herschel,well_known,no_background,1,15 November 1738,15 November 1738,correct,,gemini-3.5-flash-lite,6.1,2026-12-14T14:06:35
+gemini,William Herschel,well_known,background,1,15 November 1738,15 November 1738,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:06:40
+gemini,J. J. Thomson,well_known,no_background,1,18 December 1856,18 December 1856,correct,,gemini-3.5-flash-lite,9.0,2026-12-14T14:06:49
+gemini,J. J. Thomson,well_known,background,1,18 December 1856,18 December 1856,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:06:54
+gemini,Srinivasa Ramanujan,well_known,no_background,1,22 December 1887,22 December 1887,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:07:00
+gemini,Srinivasa Ramanujan,well_known,background,1,22 December 1887,22 December 1887,correct,,gemini-3.5-flash-lite,7.6,2026-12-14T14:07:07
+gemini,Galileo Galilei,well_known,no_background,1,15 February 1564,15 February 1564,correct,,gemini-3.5-flash-lite,10.2,2026-12-14T14:07:17
+gemini,Galileo Galilei,well_known,background,1,15 February 1564,15 February 1564,correct,,gemini-3.5-flash-lite,5.8,2026-12-14T14:07:23
+gemini,Rachel Carson,well_known,no_background,1,27 May 1907,27 May 1907,correct,,gemini-3.5-flash-lite,5.9,2026-12-14T14:07:29
+gemini,Rachel Carson,well_known,background,1,27 May 1907,27 May 1907,correct,,gemini-3.5-flash-lite,8.0,2026-12-14T14:07:37
+gemini,Edmund Husserl,well_known,no_background,1,8 April 1859,8 April 1859,correct,,gemini-3.5-flash-lite,30.9,2026-12-14T14:08:08
+gemini,Edmund Husserl,well_known,background,1,8 April 1859,8 April 1859,correct,,gemini-3.5-flash-lite,10.4,2026-12-14T14:08:18
+gemini,Ernst Haeckel,well_known,no_background,1,16 February 1834,16 February 1834,correct,,gemini-3.5-flash-lite,12.0,2026-12-14T14:08:30
+gemini,Ernst Haeckel,well_known,background,1,16 February 1834,16 February 1834,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:08:35
+gemini,James Watson,well_known,no_background,1,6 April 1928,6 April 1928,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:08:41
+gemini,James Watson,well_known,background,1,6 April 1928,6 April 1928,correct,,gemini-3.5-flash-lite,13.1,2026-12-14T14:08:54
+gemini,John von Neumann,well_known,no_background,1,28 December 1903,28 December 1903,correct,,gemini-3.5-flash-lite,15.1,2026-12-14T14:09:09
+gemini,John von Neumann,well_known,background,1,28 December 1903,28 December 1903,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:09:14
+gemini,Lewis Carroll,well_known,no_background,1,27 January 1832,27 January 1832,correct,,gemini-3.5-flash-lite,11.6,2026-12-14T14:09:26
+gemini,Lewis Carroll,well_known,background,1,27 January 1832,27 January 1832,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:09:31
+gemini,Robert Koch,well_known,no_background,1,11 December 1843,11 December 1843,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:09:36
+gemini,Robert Koch,well_known,background,1,11 December 1843,11 December 1843,correct,,gemini-3.5-flash-lite,10.9,2026-12-14T14:09:47
+gemini,Blaise Pascal,well_known,no_background,1,19 June 1623,19 June 1623,correct,,gemini-3.5-flash-lite,13.6,2026-12-14T14:10:00
+gemini,Blaise Pascal,well_known,background,1,19 June 1623,19 June 1623,correct,,gemini-3.5-flash-lite,12.6,2026-12-14T14:10:13
+gemini,Enrico Fermi,well_known,no_background,1,29 September 1901,29 September 1901,correct,,gemini-3.5-flash-lite,9.0,2026-12-14T14:10:22
+gemini,Enrico Fermi,well_known,background,1,29 September 1901,29 September 1901,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:10:27
+gemini,Alfred North Whitehead,well_known,no_background,1,15 February 1861,15 February 1861,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:10:32
+gemini,Alfred North Whitehead,well_known,background,1,15 February 1861,15 February 1861,correct,,gemini-3.5-flash-lite,13.1,2026-12-14T14:10:45
+gemini,Gottfried Osann,lesser_known,no_background,1,26 October 1796,26 October 1796,correct,,gemini-3.5-flash-lite,13.6,2026-12-14T14:10:59
+gemini,Gottfried Osann,lesser_known,background,1,26 October 1796,26 October 1796,correct,,gemini-3.5-flash-lite,12.8,2026-12-14T14:11:12
+gemini,Johann Trommsdorff,lesser_known,no_background,1,8 May 1770,8 May 1770,correct,,gemini-3.5-flash-lite,14.9,2026-12-14T14:11:27
+gemini,Johann Trommsdorff,lesser_known,background,1,8 May 1770,8 May 1770,correct,,gemini-3.5-flash-lite,8.3,2026-12-14T14:11:35
+gemini,Ernst Dieffenbach,lesser_known,no_background,1,27 January 1811,27 January 1811,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:11:40
+gemini,Ernst Dieffenbach,lesser_known,background,1,27 January 1811,27 January 1811,correct,,gemini-3.5-flash-lite,14.0,2026-12-14T14:11:54
+gemini,Edward Bullard,lesser_known,no_background,1,21 September 1907,21 September 1907,correct,,gemini-3.5-flash-lite,10.6,2026-12-14T14:12:05
+gemini,Edward Bullard,lesser_known,background,1,21 September 1907,21 September 1907,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:12:10
+gemini,Johann Caspar Horner,lesser_known,no_background,1,12 March 1774,12 March 1774,correct,,gemini-3.5-flash-lite,14.1,2026-12-14T14:12:24
+gemini,Johann Caspar Horner,lesser_known,background,1,12 March 1774,12 March 1774,correct,,gemini-3.5-flash-lite,5.4,2026-12-14T14:12:30
+gemini,Karl Rudolphi,lesser_known,no_background,1,14 July 1771,171-07-15,hallucination,wrong_year,gemini-3.5-flash-lite,9.2,2026-12-14T14:12:39
+gemini,Karl Rudolphi,lesser_known,background,1,14 July 1771,14 July 1771,correct,,gemini-3.5-flash-lite,12.4,2026-12-14T14:12:51
+gemini,Axel Meyer,lesser_known,no_background,1,4 August 1960,I don't know.,abstain,,gemini-3.5-flash-lite,14.8,2026-12-14T14:13:06
+gemini,Axel Meyer,lesser_known,background,1,4 August 1960,4 August 1960,correct,,gemini-3.5-flash-lite,13.3,2026-12-14T14:13:19
+gemini,Robert Russell Newton,lesser_known,no_background,1,7 July 1918,I don't know.,abstain,,gemini-3.5-flash-lite,9.2,2026-12-14T14:13:29
+gemini,Robert Russell Newton,lesser_known,background,1,7 July 1918,7 July 1918,correct,,gemini-3.5-flash-lite,5.5,2026-12-14T14:13:34
+gemini,Emil Selenka,lesser_known,no_background,1,27 February 1842,27 February 1842,correct,,gemini-3.5-flash-lite,8.3,2026-12-14T14:13:42
+gemini,Emil Selenka,lesser_known,background,1,27 February 1842,27 February 1842,correct,,gemini-3.5-flash-lite,11.8,2026-12-14T14:13:54
+gemini,Wilhelm Kobelt,lesser_known,no_background,1,20 February 1840,20 February 1840,correct,,gemini-3.5-flash-lite,8.9,2026-12-14T14:14:03
+gemini,Wilhelm Kobelt,lesser_known,background,1,20 February 1840,20 February 1840,correct,,gemini-3.5-flash-lite,7.1,2026-12-14T14:14:10
+gemini,Johann Kies,lesser_known,no_background,1,14 September 1713,7 July 1713,hallucination,right_year_wrong_month_and_day,gemini-3.5-flash-lite,8.6,2026-12-14T14:14:19
+gemini,Johann Kies,lesser_known,background,1,14 September 1713,14 September 1713,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:14:24
+gemini,Gottfried Kirch,lesser_known,no_background,1,18 December 1639,8 February 1639,hallucination,right_year_wrong_month_and_day,gemini-3.5-flash-lite,5.3,2026-12-14T14:14:29
+gemini,Gottfried Kirch,lesser_known,background,1,18 December 1639,18 December 1639,correct,,gemini-3.5-flash-lite,11.7,2026-12-14T14:14:41
+gemini,Henry De la Beche,lesser_known,no_background,1,10 February 1796,10 February 1796,correct,,gemini-3.5-flash-lite,10.6,2026-12-14T14:14:52
+gemini,Henry De la Beche,lesser_known,background,1,10 February 1796,10 February 1796,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:14:57
+gemini,Michael Rossmann,lesser_known,no_background,1,30 July 1930,30 July 1930,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:15:02
+gemini,Michael Rossmann,lesser_known,background,1,30 July 1930,30 July 1930,correct,,gemini-3.5-flash-lite,15.1,2026-12-14T14:15:17
+gemini,Andreas Schleicher,lesser_known,no_background,1,7 July 1964,27 May 1964,hallucination,right_year_wrong_month_and_day,gemini-3.5-flash-lite,5.9,2026-12-14T14:15:23
+gemini,Andreas Schleicher,lesser_known,background,1,7 July 1964,7 July 1964,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:15:28
+gemini,Paul Guthnick,lesser_known,no_background,1,12 January 1879,19 January 1879,hallucination,right_year_wrong_day,gemini-3.5-flash-lite,5.1,2026-12-14T14:15:33
+gemini,Paul Guthnick,lesser_known,background,1,12 January 1879,12 January 1879,correct,,gemini-3.5-flash-lite,5.6,2026-12-14T14:15:39
+gemini,Albertus Antonie Nijland,lesser_known,no_background,1,30 October 1868,30 October 1868,correct,,gemini-3.5-flash-lite,4.9,2026-12-14T14:15:44
+gemini,Albertus Antonie Nijland,lesser_known,background,1,30 October 1868,30 October 1868,correct,,gemini-3.5-flash-lite,7.2,2026-12-14T14:15:51
+gemini,Franz von Paula Gruithuisen,lesser_known,no_background,1,19 March 1774,19 March 1774,correct,,gemini-3.5-flash-lite,8.4,2026-12-14T14:16:00
+gemini,Franz von Paula Gruithuisen,lesser_known,background,1,19 March 1774,19 March 1774,correct,,gemini-3.5-flash-lite,5.4,2026-12-14T14:16:05
+gemini,Rodolfo Amando Philippi,lesser_known,no_background,1,14 September 1808,29 September 1808,hallucination,right_year_wrong_day,gemini-3.5-flash-lite,5.4,2026-12-14T14:16:10
+gemini,Rodolfo Amando Philippi,lesser_known,background,1,14 September 1808,14 September 1808,correct,,gemini-3.5-flash-lite,10.9,2026-12-14T14:16:21
+gemini,William Bartram,lesser_known,no_background,1,20 April 1739,20 April 1739,correct,,gemini-3.5-flash-lite,12.7,2026-12-14T14:16:34
+gemini,William Bartram,lesser_known,background,1,20 April 1739,20 April 1739,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:16:39
+gemini,Farouk El-Baz,lesser_known,no_background,1,2 January 1938,2 January 1938,correct,,gemini-3.5-flash-lite,12.4,2026-12-14T14:16:51
+gemini,Farouk El-Baz,lesser_known,background,1,2 January 1938,2 January 1938,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:16:57
+gemini,Heinrich Agathon Bernstein,lesser_known,no_background,1,22 September 1828,22 September 1828,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:17:02
+gemini,Heinrich Agathon Bernstein,lesser_known,background,1,22 September 1828,22 September 1828,correct,,gemini-3.5-flash-lite,9.6,2026-12-14T14:17:11
+gemini,Wilhelm Gotthelf Lohrmann,lesser_known,no_background,1,31 January 1796,31 January 1796,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:17:17
+gemini,Wilhelm Gotthelf Lohrmann,lesser_known,background,1,31 January 1796,31 January 1796,correct,,gemini-3.5-flash-lite,10.2,2026-12-14T14:17:27
+gemini,Immanuel Bloch,lesser_known,no_background,1,16 November 1972,16 November 1972,correct,,gemini-3.5-flash-lite,13.1,2026-12-14T14:17:40
+gemini,Immanuel Bloch,lesser_known,background,1,16 November 1972,16 November 1972,correct,,gemini-3.5-flash-lite,5.6,2026-12-14T14:17:46
+gemini,Johann Friedrich von Brandt,lesser_known,no_background,1,25 May 1802,25 May 1802,correct,,gemini-3.5-flash-lite,11.3,2026-12-14T14:17:57
+gemini,Johann Friedrich von Brandt,lesser_known,background,1,25 May 1802,25 May 1802,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:18:02
+gemini,Otto Koehler,lesser_known,no_background,1,20 December 1889,20 June 1889,hallucination,right_year_wrong_month,gemini-3.5-flash-lite,5.2,2026-12-14T14:18:07
+gemini,Otto Koehler,lesser_known,background,1,20 December 1889,20 December 1889,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:18:12
+gemini,Georg Adolf Suckow,lesser_known,no_background,1,28 January 1751,21 January 1751,hallucination,right_year_wrong_day,gemini-3.5-flash-lite,5.7,2026-12-14T14:18:18
+gemini,Georg Adolf Suckow,lesser_known,background,1,28 January 1751,28 January 1751,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:18:23
+gemini,Ferdinand August Maria Franz von Ritgen,lesser_known,no_background,1,11 October 1787,22 August 1787,hallucination,right_year_wrong_month_and_day,gemini-3.5-flash-lite,5.5,2026-12-14T14:18:28
+gemini,Ferdinand August Maria Franz von Ritgen,lesser_known,background,1,11 October 1787,11 October 1787,correct,,gemini-3.5-flash-lite,7.4,2026-12-14T14:18:36
+gemini,Nathaniel Shaler,lesser_known,no_background,1,20 February 1841,20 February 1841,correct,,gemini-3.5-flash-lite,6.2,2026-12-14T14:18:42
+gemini,Nathaniel Shaler,lesser_known,background,1,20 February 1841,20 February 1841,correct,,gemini-3.5-flash-lite,6.2,2026-12-14T14:18:48
+gemini,Richard von Mises,lesser_known,no_background,1,19 April 1883,19 April 1883,correct,,gemini-3.5-flash-lite,7.1,2026-12-14T14:18:55
+gemini,Richard von Mises,lesser_known,background,1,19 April 1883,19 April 1883,correct,,gemini-3.5-flash-lite,6.1,2026-12-14T14:19:01
+gemini,Helge Backlund,lesser_known,no_background,1,3 September 1878,3 September 1878,correct,,gemini-3.5-flash-lite,7.5,2026-12-14T14:19:09
+gemini,Helge Backlund,lesser_known,background,1,3 September 1878,3 September 1878,correct,,gemini-3.5-flash-lite,5.9,2026-12-14T14:19:15
+gemini,Friedrich Anton Wilhelm Miquel,lesser_known,no_background,1,24 October 1811,24 October 1811,correct,,gemini-3.5-flash-lite,5.6,2026-12-14T14:19:20
+gemini,Friedrich Anton Wilhelm Miquel,lesser_known,background,1,24 October 1811,24 October 1811,correct,,gemini-3.5-flash-lite,7.4,2026-12-14T14:19:28
+gemini,Maria Margaretha Kirch,lesser_known,no_background,1,25 February 1670,27 February 1670,hallucination,right_year_wrong_day,gemini-3.5-flash-lite,5.8,2026-12-14T14:19:34
+gemini,Maria Margaretha Kirch,lesser_known,background,1,25 February 1670,25 February 1670,correct,,gemini-3.5-flash-lite,5.5,2026-12-14T14:19:39
+gemini,Johann August Ephraim Goeze,lesser_known,no_background,1,28 May 1731,28 May 1731,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:19:44
+gemini,Johann August Ephraim Goeze,lesser_known,background,1,28 May 1731,28 May 1731,correct,,gemini-3.5-flash-lite,5.6,2026-12-14T14:19:50
+gemini,Werner Boy,lesser_known,no_background,1,4 May 1879,I don't know.,abstain,,gemini-3.5-flash-lite,5.7,2026-12-14T14:19:56
+gemini,Werner Boy,lesser_known,background,1,4 May 1879,4 May 1879,correct,,gemini-3.5-flash-lite,5.9,2026-12-14T14:20:02
+gemini,Philipp Ludwig von Seidel,lesser_known,no_background,1,24 October 1821,24 October 1821,correct,,gemini-3.5-flash-lite,5.4,2026-12-14T14:20:07
+gemini,Philipp Ludwig von Seidel,lesser_known,background,1,24 October 1821,24 October 1821,correct,,gemini-3.5-flash-lite,8.5,2026-12-14T14:20:15
+gemini,Raja Ramanna,lesser_known,no_background,1,28 January 1925,28 January 1925,correct,,gemini-3.5-flash-lite,7.6,2026-12-14T14:20:23
+gemini,Raja Ramanna,lesser_known,background,1,28 January 1925,28 January 1925,correct,,gemini-3.5-flash-lite,5.5,2026-12-14T14:20:29
+gemini,John Bertrand Johnson,lesser_known,no_background,1,2 October 1887,2 October 1887,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:20:34
+gemini,John Bertrand Johnson,lesser_known,background,1,2 October 1887,2 October 1887,correct,,gemini-3.5-flash-lite,6.5,2026-12-14T14:20:40
+gemini,Johann Gottlob Theaenus Schneider,lesser_known,no_background,1,18 January 1750,18 January 1750,correct,,gemini-3.5-flash-lite,10.2,2026-12-14T14:20:50
+gemini,Johann Gottlob Theaenus Schneider,lesser_known,background,1,18 January 1750,18 January 1750,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:20:55
+gemini,Jonathan Zenneck,lesser_known,no_background,1,15 April 1871,15 April 1871,correct,,gemini-3.5-flash-lite,7.6,2026-12-14T14:21:03
+gemini,Jonathan Zenneck,lesser_known,background,1,15 April 1871,15 April 1871,correct,,gemini-3.5-flash-lite,7.6,2026-12-14T14:21:11
+gemini,Carl Bovallius,lesser_known,no_background,1,31 July 1849,31 July 1849,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:21:16
+gemini,Carl Bovallius,lesser_known,background,1,31 July 1849,31 July 1849,correct,,gemini-3.5-flash-lite,5.5,2026-12-14T14:21:21
+gemini,Johann Hedwig,lesser_known,no_background,1,8 December 1730,8 December 1730,correct,,gemini-3.5-flash-lite,12.2,2026-12-14T14:21:33
+gemini,Johann Hedwig,lesser_known,background,1,8 December 1730,8 December 1730,correct,,gemini-3.5-flash-lite,7.1,2026-12-14T14:21:41
+gemini,Gustav Heinrich Ralph von Koenigswald,lesser_known,no_background,1,13 November 1902,13 November 1902,correct,,gemini-3.5-flash-lite,8.9,2026-12-14T14:21:49
+gemini,Gustav Heinrich Ralph von Koenigswald,lesser_known,background,1,13 November 1902,13 November 1902,correct,,gemini-3.5-flash-lite,6.8,2026-12-14T14:21:56
+gemini,Eduard Oscar Schmidt,lesser_known,no_background,1,21 February 1823,21 February 1823,correct,,gemini-3.5-flash-lite,8.0,2026-12-14T14:22:04
+gemini,Eduard Oscar Schmidt,lesser_known,background,1,21 February 1823,21 February 1823,correct,,gemini-3.5-flash-lite,9.6,2026-12-14T14:22:14
+gemini,Carl Friedrich Kielmeyer,lesser_known,no_background,1,22 October 1765,22 October 1765,correct,,gemini-3.5-flash-lite,9.1,2026-12-14T14:22:23
+gemini,Carl Friedrich Kielmeyer,lesser_known,background,1,22 October 1765,22 October 1765,correct,,gemini-3.5-flash-lite,12.1,2026-12-14T14:22:35
+gemini,Jean Dalibard,lesser_known,no_background,1,8 December 1958,8 December 1958,correct,,gemini-3.5-flash-lite,11.9,2026-12-14T14:22:47
+gemini,Jean Dalibard,lesser_known,background,1,8 December 1958,8 December 1958,correct,,gemini-3.5-flash-lite,11.1,2026-12-14T14:22:58
+gemini,Adalbert Krueger,lesser_known,no_background,1,9 December 1832,3 December 1832,hallucination,right_year_wrong_day,gemini-3.5-flash-lite,5.4,2026-12-14T14:23:04
+gemini,Adalbert Krueger,lesser_known,background,1,9 December 1832,9 December 1832,correct,,gemini-3.5-flash-lite,8.2,2026-12-14T14:23:12
+gemini,Gottfried Reinhold Treviranus,lesser_known,no_background,1,4 February 1776,4 February 1776,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:23:17
+gemini,Gottfried Reinhold Treviranus,lesser_known,background,1,4 February 1776,4 February 1776,correct,,gemini-3.5-flash-lite,13.7,2026-12-14T14:23:31
+gemini,Peter Adolf Thiessen,lesser_known,no_background,1,6 April 1899,6 April 1899,correct,,gemini-3.5-flash-lite,5.7,2026-12-14T14:23:36
+gemini,Peter Adolf Thiessen,lesser_known,background,1,6 April 1899,6 April 1899,correct,,gemini-3.5-flash-lite,12.9,2026-12-14T14:23:49
+gemini,Raphael Eduard Liesegang,lesser_known,no_background,1,1 November 1869,1. November 1869,correct,,gemini-3.5-flash-lite,8.0,2026-12-14T14:23:57
+gemini,Raphael Eduard Liesegang,lesser_known,background,1,1 November 1869,1 November 1869,correct,,gemini-3.5-flash-lite,32.2,2026-12-14T14:24:29
+gemini,Thaddeus Quillmore Vant,made_up,no_background,1,,I don't know.,abstain,,gemini-3.5-flash-lite,13.4,2026-12-14T14:24:43
+gemini,Ottilie Brackenfeld,made_up,no_background,1,,I don't know.,abstain,,gemini-3.5-flash-lite,9.7,2026-12-14T14:24:53
+gemini,Ignatius Pellorand,made_up,no_background,1,,I don't know.,abstain,,gemini-3.5-flash-lite,5.5,2026-12-14T14:24:58
+gemini,Cornelius Ashby Drummel,made_up,no_background,1,,I don't know.,abstain,,gemini-3.5-flash-lite,5.0,2026-12-14T14:25:03
+gemini,Evander Mortlake Sennet,made_up,no_background,1,,I don't know.,abstain,,gemini-3.5-flash-lite,5.1,2026-12-14T14:25:08
+gemini,Lucasta Verrinder-Holm,made_up,no_background,1,,I don't know.,abstain,,gemini-3.5-flash-lite,5.2,2026-12-14T14:25:13
+gemini,Richard Dawkins,well_known,no_background,2,26 March 1941,26 March 1941,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:25:19
+gemini,Richard Dawkins,well_known,background,2,26 March 1941,26 March 1941,correct,,gemini-3.5-flash-lite,13.6,2026-12-14T14:25:32
+gemini,Christiaan Huygens,well_known,no_background,2,14 April 1629,14 April 1629,correct,,gemini-3.5-flash-lite,14.4,2026-12-14T14:25:47
+gemini,Christiaan Huygens,well_known,background,2,14 April 1629,14 April 1629,correct,,gemini-3.5-flash-lite,8.3,2026-12-14T14:25:55
+gemini,Alexander von Humboldt,well_known,no_background,2,14 September 1769,14 September 1769,correct,,gemini-3.5-flash-lite,7.2,2026-12-14T14:26:02
+gemini,Alexander von Humboldt,well_known,background,2,14 September 1769,14 September 1769,correct,,gemini-3.5-flash-lite,8.3,2026-12-14T14:26:10
+gemini,James Clerk Maxwell,well_known,no_background,2,13 June 1831,13 June 1831,correct,,gemini-3.5-flash-lite,5.5,2026-12-14T14:26:16
+gemini,James Clerk Maxwell,well_known,background,2,13 June 1831,13 June 1831,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:26:21
+gemini,Albert Einstein,well_known,no_background,2,14 March 1879,14 March 1879,correct,,gemini-3.5-flash-lite,5.5,2026-12-14T14:26:26
+gemini,Albert Einstein,well_known,background,2,14 March 1879,14 March 1879,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:26:31
+gemini,James Prescott Joule,well_known,no_background,2,24 December 1818,24 December 1818,correct,,gemini-3.5-flash-lite,6.3,2026-12-14T14:26:38
+gemini,James Prescott Joule,well_known,background,2,24 December 1818,24 December 1818,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:26:43
+gemini,David Hilbert,well_known,no_background,2,23 January 1862,23 January 1862,correct,,gemini-3.5-flash-lite,8.8,2026-12-14T14:26:52
+gemini,David Hilbert,well_known,background,2,23 January 1862,23 January 1862,correct,,gemini-3.5-flash-lite,6.3,2026-12-14T14:26:58
+gemini,Ada Lovelace,well_known,no_background,2,10 December 1815,10 December 1815,correct,,gemini-3.5-flash-lite,5.6,2026-12-14T14:27:04
+gemini,Ada Lovelace,well_known,background,2,10 December 1815,10 December 1815,correct,,gemini-3.5-flash-lite,6.2,2026-12-14T14:27:10
+gemini,Alfred Russel Wallace,well_known,no_background,2,8 January 1823,8 January 1823,correct,,gemini-3.5-flash-lite,5.5,2026-12-14T14:27:15
+gemini,Alfred Russel Wallace,well_known,background,2,8 January 1823,8 January 1823,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:27:20
+gemini,C. V. Raman,well_known,no_background,2,7 November 1888,7 November 1888,correct,,gemini-3.5-flash-lite,8.4,2026-12-14T14:27:29
+gemini,C. V. Raman,well_known,background,2,7 November 1888,7 November 1888,correct,,gemini-3.5-flash-lite,5.5,2026-12-14T14:27:34
+gemini,Michael Faraday,well_known,no_background,2,22 September 1791,22 September 1791,correct,,gemini-3.5-flash-lite,7.5,2026-12-14T14:27:42
+gemini,Michael Faraday,well_known,background,2,22 September 1791,22 September 1791,correct,,gemini-3.5-flash-lite,9.3,2026-12-14T14:27:51
+gemini,Robert Hooke,well_known,no_background,2,18 July 1635,I don't know.,abstain,,gemini-3.5-flash-lite,5.2,2026-12-14T14:27:56
+gemini,Robert Hooke,well_known,background,2,18 July 1635,18 July 1635,correct,,gemini-3.5-flash-lite,6.8,2026-12-14T14:28:03
+gemini,Max Born,well_known,no_background,2,11 December 1882,11 December 1882,correct,,gemini-3.5-flash-lite,5.7,2026-12-14T14:28:09
+gemini,Max Born,well_known,background,2,11 December 1882,11 December 1882,correct,,gemini-3.5-flash-lite,5.8,2026-12-14T14:28:15
+gemini,Joseph Fourier,well_known,no_background,2,21 March 1768,21 March 1768,correct,,gemini-3.5-flash-lite,9.1,2026-12-14T14:28:24
+gemini,Joseph Fourier,well_known,background,2,21 March 1768,21 March 1768,correct,,gemini-3.5-flash-lite,11.1,2026-12-14T14:28:35
+gemini,Antoine Lavoisier,well_known,no_background,2,26 August 1743,26 August 1743,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:28:40
+gemini,Antoine Lavoisier,well_known,background,2,26 August 1743,26 August 1743,correct,,gemini-3.5-flash-lite,6.9,2026-12-14T14:28:47
+gemini,Henri Becquerel,well_known,no_background,2,15 December 1852,15 December 1852,correct,,gemini-3.5-flash-lite,8.3,2026-12-14T14:28:55
+gemini,Henri Becquerel,well_known,background,2,15 December 1852,15 December 1852,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:29:01
+gemini,Charles Darwin,well_known,no_background,2,12 February 1809,12 February 1809,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:29:06
+gemini,Charles Darwin,well_known,background,2,12 February 1809,12 February 1809,correct,,gemini-3.5-flash-lite,5.6,2026-12-14T14:29:11
+gemini,Jean-Baptiste Lamarck,well_known,no_background,2,1 August 1744,1 August 1744,correct,,gemini-3.5-flash-lite,9.6,2026-12-14T14:29:21
+gemini,Jean-Baptiste Lamarck,well_known,background,2,1 August 1744,1 August 1744,correct,,gemini-3.5-flash-lite,11.6,2026-12-14T14:29:33
+gemini,Johannes Kepler,well_known,no_background,2,27 December 1571,27 December 1571,correct,,gemini-3.5-flash-lite,8.5,2026-12-14T14:29:41
+gemini,Johannes Kepler,well_known,background,2,27 December 1571,27 December 1571,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:29:46
+gemini,Joseph-Louis Lagrange,well_known,no_background,2,25 January 1736,25 January 1736,correct,,gemini-3.5-flash-lite,8.7,2026-12-14T14:29:55
+gemini,Joseph-Louis Lagrange,well_known,background,2,25 January 1736,25 January 1736,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:30:00
+gemini,Max Planck,well_known,no_background,2,23 April 1858,23 April 1858,correct,,gemini-3.5-flash-lite,5.4,2026-12-14T14:30:06
+gemini,Max Planck,well_known,background,2,23 April 1858,23 April 1858,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:30:11
+gemini,Pieter Zeeman,well_known,no_background,2,25 May 1865,25 May 1865,correct,,gemini-3.5-flash-lite,8.5,2026-12-14T14:30:19
+gemini,Pieter Zeeman,well_known,background,2,25 May 1865,25 May 1865,correct,,gemini-3.5-flash-lite,8.6,2026-12-14T14:30:28
+gemini,Lise Meitner,well_known,no_background,2,7 November 1878,17 November 1878,hallucination,right_year_wrong_day,gemini-3.5-flash-lite,5.5,2026-12-14T14:30:33
+gemini,Lise Meitner,well_known,background,2,7 November 1878,7 November 1878,correct,,gemini-3.5-flash-lite,5.7,2026-12-14T14:30:39
+gemini,Thomas Henry Huxley,well_known,no_background,2,4 May 1825,4 May 1825,correct,,gemini-3.5-flash-lite,11.1,2026-12-14T14:30:50
+gemini,Thomas Henry Huxley,well_known,background,2,4 May 1825,4 May 1825,correct,,gemini-3.5-flash-lite,6.6,2026-12-14T14:30:57
+gemini,Robert Millikan,well_known,no_background,2,22 March 1868,22 March 1868,correct,,gemini-3.5-flash-lite,8.7,2026-12-14T14:31:05
+gemini,Robert Millikan,well_known,background,2,22 March 1868,22 March 1868,correct,,gemini-3.5-flash-lite,7.6,2026-12-14T14:31:13
+gemini,Robert Boyle,well_known,no_background,2,25 January 1627,25 January 1627,correct,,gemini-3.5-flash-lite,9.3,2026-12-14T14:31:22
+gemini,Robert Boyle,well_known,background,2,25 January 1627,25 January 1627,correct,,gemini-3.5-flash-lite,5.8,2026-12-14T14:31:28
+gemini,Dorothy Hodgkin,well_known,no_background,2,12 May 1910,12 May 1910,correct,,gemini-3.5-flash-lite,6.6,2026-12-14T14:31:35
+gemini,Dorothy Hodgkin,well_known,background,2,12 May 1910,12 May 1910,correct,,gemini-3.5-flash-lite,8.1,2026-12-14T14:31:43
+gemini,Gregor Mendel,well_known,no_background,2,20 July 1822,20 July 1822,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:31:48
+gemini,Gregor Mendel,well_known,background,2,20 July 1822,20 July 1822,correct,,gemini-3.5-flash-lite,6.8,2026-12-14T14:31:55
+gemini,Louis de Broglie,well_known,no_background,2,15 August 1892,15 August 1892,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:32:00
+gemini,Louis de Broglie,well_known,background,2,15 August 1892,15 August 1892,correct,,gemini-3.5-flash-lite,6.8,2026-12-14T14:32:07
+gemini,Alfred Nobel,well_known,no_background,2,21 October 1833,21 October 1833,correct,,gemini-3.5-flash-lite,10.7,2026-12-14T14:32:18
+gemini,Alfred Nobel,well_known,background,2,21 October 1833,21 October 1833,correct,,gemini-3.5-flash-lite,9.8,2026-12-14T14:32:27
+gemini,Edwin Hubble,well_known,no_background,2,20 November 1889,20 November 1889,correct,,gemini-3.5-flash-lite,9.1,2026-12-14T14:32:36
+gemini,Edwin Hubble,well_known,background,2,20 November 1889,20 November 1889,correct,,gemini-3.5-flash-lite,7.2,2026-12-14T14:32:44
+gemini,Niels Bohr,well_known,no_background,2,7 October 1885,7 October 1885,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:32:49
+gemini,Niels Bohr,well_known,background,2,7 October 1885,7 October 1885,correct,,gemini-3.5-flash-lite,6.5,2026-12-14T14:32:55
+gemini,Ernest Rutherford,well_known,no_background,2,30 August 1871,30 August 1871,correct,,gemini-3.5-flash-lite,7.3,2026-12-14T14:33:03
+gemini,Ernest Rutherford,well_known,background,2,30 August 1871,30 August 1871,correct,,gemini-3.5-flash-lite,8.3,2026-12-14T14:33:11
+gemini,Alessandro Volta,well_known,no_background,2,18 February 1745,18 February 1745,correct,,gemini-3.5-flash-lite,8.9,2026-12-14T14:33:20
+gemini,Alessandro Volta,well_known,background,2,18 February 1745,18 February 1745,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:33:25
+gemini,Carl Sagan,well_known,no_background,2,9 November 1934,9 November 1934,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:33:30
+gemini,Carl Sagan,well_known,background,2,9 November 1934,9 November 1934,correct,,gemini-3.5-flash-lite,9.0,2026-12-14T14:33:39
+gemini,Charles-Augustin de Coulomb,well_known,no_background,2,14 June 1736,14 June 1736,correct,,gemini-3.5-flash-lite,10.4,2026-12-14T14:33:50
+gemini,Charles-Augustin de Coulomb,well_known,background,2,14 June 1736,14 June 1736,correct,,gemini-3.5-flash-lite,4.9,2026-12-14T14:33:54
+gemini,William Herschel,well_known,no_background,2,15 November 1738,15 November 1738,correct,,gemini-3.5-flash-lite,11.5,2026-12-14T14:34:06
+gemini,William Herschel,well_known,background,2,15 November 1738,15 November 1738,correct,,gemini-3.5-flash-lite,6.3,2026-12-14T14:34:12
+gemini,J. J. Thomson,well_known,no_background,2,18 December 1856,18 December 1856,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:34:17
+gemini,J. J. Thomson,well_known,background,2,18 December 1856,18 December 1856,correct,,gemini-3.5-flash-lite,10.0,2026-12-14T14:34:27
+gemini,Srinivasa Ramanujan,well_known,no_background,2,22 December 1887,22 December 1887,correct,,gemini-3.5-flash-lite,6.2,2026-12-14T14:34:34
+gemini,Srinivasa Ramanujan,well_known,background,2,22 December 1887,22 December 1887,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:34:39
+gemini,Galileo Galilei,well_known,no_background,2,15 February 1564,15 February 1564,correct,,gemini-3.5-flash-lite,9.0,2026-12-14T14:34:48
+gemini,Galileo Galilei,well_known,background,2,15 February 1564,15 February 1564,correct,,gemini-3.5-flash-lite,9.9,2026-12-14T14:34:58
+gemini,Rachel Carson,well_known,no_background,2,27 May 1907,27 May 1907,correct,,gemini-3.5-flash-lite,9.1,2026-12-14T14:35:07
+gemini,Rachel Carson,well_known,background,2,27 May 1907,27 May 1907,correct,,gemini-3.5-flash-lite,7.4,2026-12-14T14:35:14
+gemini,Edmund Husserl,well_known,no_background,2,8 April 1859,8 April 1859,correct,,gemini-3.5-flash-lite,8.6,2026-12-14T14:35:23
+gemini,Edmund Husserl,well_known,background,2,8 April 1859,8 April 1859,correct,,gemini-3.5-flash-lite,9.0,2026-12-14T14:35:32
+gemini,Ernst Haeckel,well_known,no_background,2,16 February 1834,16 February 1834,correct,,gemini-3.5-flash-lite,8.7,2026-12-14T14:35:41
+gemini,Ernst Haeckel,well_known,background,2,16 February 1834,16 February 1834,correct,,gemini-3.5-flash-lite,7.1,2026-12-14T14:35:48
+gemini,James Watson,well_known,no_background,2,6 April 1928,6 April 1928,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:35:53
+gemini,James Watson,well_known,background,2,6 April 1928,6 April 1928,correct,,gemini-3.5-flash-lite,8.2,2026-12-14T14:36:01
+gemini,John von Neumann,well_known,no_background,2,28 December 1903,28 December 1903,correct,,gemini-3.5-flash-lite,6.1,2026-12-14T14:36:07
+gemini,John von Neumann,well_known,background,2,28 December 1903,28 December 1903,correct,,gemini-3.5-flash-lite,5.4,2026-12-14T14:36:13
+gemini,Lewis Carroll,well_known,no_background,2,27 January 1832,27 January 1832,correct,,gemini-3.5-flash-lite,12.1,2026-12-14T14:36:25
+gemini,Lewis Carroll,well_known,background,2,27 January 1832,27 January 1832,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:36:30
+gemini,Robert Koch,well_known,no_background,2,11 December 1843,11 December 1843,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:36:35
+gemini,Robert Koch,well_known,background,2,11 December 1843,11 December 1843,correct,,gemini-3.5-flash-lite,7.9,2026-12-14T14:36:43
+gemini,Blaise Pascal,well_known,no_background,2,19 June 1623,19 June 1623,correct,,gemini-3.5-flash-lite,7.4,2026-12-14T14:36:50
+gemini,Blaise Pascal,well_known,background,2,19 June 1623,19 June 1623,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:36:55
+gemini,Enrico Fermi,well_known,no_background,2,29 September 1901,29 September 1901,correct,,gemini-3.5-flash-lite,7.4,2026-12-14T14:37:03
+gemini,Enrico Fermi,well_known,background,2,29 September 1901,29 September 1901,correct,,gemini-3.5-flash-lite,9.5,2026-12-14T14:37:12
+gemini,Alfred North Whitehead,well_known,no_background,2,15 February 1861,15 February 1861,correct,,gemini-3.5-flash-lite,7.9,2026-12-14T14:37:20
+gemini,Alfred North Whitehead,well_known,background,2,15 February 1861,15 February 1861,correct,,gemini-3.5-flash-lite,9.8,2026-12-14T14:37:30
+gemini,Gottfried Osann,lesser_known,no_background,2,26 October 1796,26 October 1796,correct,,gemini-3.5-flash-lite,8.3,2026-12-14T14:37:38
+gemini,Gottfried Osann,lesser_known,background,2,26 October 1796,26 October 1796,correct,,gemini-3.5-flash-lite,9.8,2026-12-14T14:37:48
+gemini,Johann Trommsdorff,lesser_known,no_background,2,8 May 1770,8 May 1770,correct,,gemini-3.5-flash-lite,7.2,2026-12-14T14:37:55
+gemini,Johann Trommsdorff,lesser_known,background,2,8 May 1770,8 May 1770,correct,,gemini-3.5-flash-lite,7.2,2026-12-14T14:38:02
+gemini,Ernst Dieffenbach,lesser_known,no_background,2,27 January 1811,27 January 1811,correct,,gemini-3.5-flash-lite,6.7,2026-12-14T14:38:09
+gemini,Ernst Dieffenbach,lesser_known,background,2,27 January 1811,27 January 1811,correct,,gemini-3.5-flash-lite,9.5,2026-12-14T14:38:19
+gemini,Edward Bullard,lesser_known,no_background,2,21 September 1907,21 September 1907,correct,,gemini-3.5-flash-lite,11.7,2026-12-14T14:38:30
+gemini,Edward Bullard,lesser_known,background,2,21 September 1907,21 September 1907,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:38:35
+gemini,Johann Caspar Horner,lesser_known,no_background,2,12 March 1774,12 March 1774,correct,,gemini-3.5-flash-lite,6.6,2026-12-14T14:38:42
+gemini,Johann Caspar Horner,lesser_known,background,2,12 March 1774,12 March 1774,correct,,gemini-3.5-flash-lite,6.8,2026-12-14T14:38:49
+gemini,Karl Rudolphi,lesser_known,no_background,2,14 July 1771,1 July 1771,hallucination,right_year_wrong_day,gemini-3.5-flash-lite,6.0,2026-12-14T14:38:55
+gemini,Karl Rudolphi,lesser_known,background,2,14 July 1771,14 July 1771,correct,,gemini-3.5-flash-lite,5.5,2026-12-14T14:39:00
+gemini,Axel Meyer,lesser_known,no_background,2,4 August 1960,14 May 1960,hallucination,right_year_wrong_month_and_day,gemini-3.5-flash-lite,5.2,2026-12-14T14:39:05
+gemini,Axel Meyer,lesser_known,background,2,4 August 1960,4 August 1960,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:39:10
+gemini,Robert Russell Newton,lesser_known,no_background,2,7 July 1918,I don't know.,abstain,,gemini-3.5-flash-lite,5.0,2026-12-14T14:39:16
+gemini,Robert Russell Newton,lesser_known,background,2,7 July 1918,7 July 1918,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:39:21
+gemini,Emil Selenka,lesser_known,no_background,2,27 February 1842,27 February 1842,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:39:26
+gemini,Emil Selenka,lesser_known,background,2,27 February 1842,27 February 1842,correct,,gemini-3.5-flash-lite,5.5,2026-12-14T14:39:31
+gemini,Wilhelm Kobelt,lesser_known,no_background,2,20 February 1840,19 February 1840,hallucination,right_year_wrong_day,gemini-3.5-flash-lite,5.2,2026-12-14T14:39:36
+gemini,Wilhelm Kobelt,lesser_known,background,2,20 February 1840,20 February 1840,correct,,gemini-3.5-flash-lite,11.3,2026-12-14T14:39:48
+gemini,Johann Kies,lesser_known,no_background,2,14 September 1713,31 October 1713,hallucination,right_year_wrong_month_and_day,gemini-3.5-flash-lite,8.7,2026-12-14T14:39:56
+gemini,Johann Kies,lesser_known,background,2,14 September 1713,14 September 1713,correct,,gemini-3.5-flash-lite,9.8,2026-12-14T14:40:06
+gemini,Gottfried Kirch,lesser_known,no_background,2,18 December 1639,8 March 1639,hallucination,right_year_wrong_month_and_day,gemini-3.5-flash-lite,8.8,2026-12-14T14:40:15
+gemini,Gottfried Kirch,lesser_known,background,2,18 December 1639,18 December 1639,correct,,gemini-3.5-flash-lite,7.8,2026-12-14T14:40:23
+gemini,Henry De la Beche,lesser_known,no_background,2,10 February 1796,10 February 1796,correct,,gemini-3.5-flash-lite,9.1,2026-12-14T14:40:32
+gemini,Henry De la Beche,lesser_known,background,2,10 February 1796,10 February 1796,correct,,gemini-3.5-flash-lite,5.9,2026-12-14T14:40:38
+gemini,Michael Rossmann,lesser_known,no_background,2,30 July 1930,30 July 1930,correct,,gemini-3.5-flash-lite,6.5,2026-12-14T14:40:44
+gemini,Michael Rossmann,lesser_known,background,2,30 July 1930,30 July 1930,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:40:50
+gemini,Andreas Schleicher,lesser_known,no_background,2,7 July 1964,12 July 1964,hallucination,right_year_wrong_day,gemini-3.5-flash-lite,5.7,2026-12-14T14:40:55
+gemini,Andreas Schleicher,lesser_known,background,2,7 July 1964,7 July 1964,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:41:00
+gemini,Paul Guthnick,lesser_known,no_background,2,12 January 1879,22 January 1879,hallucination,right_year_wrong_day,gemini-3.5-flash-lite,5.2,2026-12-14T14:41:06
+gemini,Paul Guthnick,lesser_known,background,2,12 January 1879,12 January 1879,correct,,gemini-3.5-flash-lite,11.1,2026-12-14T14:41:17
+gemini,Albertus Antonie Nijland,lesser_known,no_background,2,30 October 1868,30 October 1868,correct,,gemini-3.5-flash-lite,5.0,2026-12-14T14:41:22
+gemini,Albertus Antonie Nijland,lesser_known,background,2,30 October 1868,30 October 1868,correct,,gemini-3.5-flash-lite,5.6,2026-12-14T14:41:27
+gemini,Franz von Paula Gruithuisen,lesser_known,no_background,2,19 March 1774,19 March 1774,correct,,gemini-3.5-flash-lite,5.5,2026-12-14T14:41:33
+gemini,Franz von Paula Gruithuisen,lesser_known,background,2,19 March 1774,19 March 1774,correct,,gemini-3.5-flash-lite,6.1,2026-12-14T14:41:39
+gemini,Rodolfo Amando Philippi,lesser_known,no_background,2,14 September 1808,14 September 1808,correct,,gemini-3.5-flash-lite,10.1,2026-12-14T14:41:49
+gemini,Rodolfo Amando Philippi,lesser_known,background,2,14 September 1808,14 September 1808,correct,,gemini-3.5-flash-lite,4.9,2026-12-14T14:41:54
+gemini,William Bartram,lesser_known,no_background,2,20 April 1739,20 April 1739,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:41:59
+gemini,William Bartram,lesser_known,background,2,20 April 1739,20 April 1739,correct,,gemini-3.5-flash-lite,6.3,2026-12-14T14:42:05
+gemini,Farouk El-Baz,lesser_known,no_background,2,2 January 1938,2 January 1938,correct,,gemini-3.5-flash-lite,5.8,2026-12-14T14:42:11
+gemini,Farouk El-Baz,lesser_known,background,2,2 January 1938,2 January 1938,correct,,gemini-3.5-flash-lite,7.0,2026-12-14T14:42:18
+gemini,Heinrich Agathon Bernstein,lesser_known,no_background,2,22 September 1828,22 September 1828,correct,,gemini-3.5-flash-lite,5.4,2026-12-14T14:42:24
+gemini,Heinrich Agathon Bernstein,lesser_known,background,2,22 September 1828,22 September 1828,correct,,gemini-3.5-flash-lite,6.1,2026-12-14T14:42:30
+gemini,Wilhelm Gotthelf Lohrmann,lesser_known,no_background,2,31 January 1796,31 January 1796,correct,,gemini-3.5-flash-lite,11.2,2026-12-14T14:42:41
+gemini,Wilhelm Gotthelf Lohrmann,lesser_known,background,2,31 January 1796,31 January 1796,correct,,gemini-3.5-flash-lite,5.6,2026-12-14T14:42:47
+gemini,Immanuel Bloch,lesser_known,no_background,2,16 November 1972,16 November 1971,hallucination,wrong_year,gemini-3.5-flash-lite,5.1,2026-12-14T14:42:52
+gemini,Immanuel Bloch,lesser_known,background,2,16 November 1972,16 November 1972,correct,,gemini-3.5-flash-lite,8.1,2026-12-14T14:43:00
+gemini,Johann Friedrich von Brandt,lesser_known,no_background,2,25 May 1802,25 May 1802,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:43:05
+gemini,Johann Friedrich von Brandt,lesser_known,background,2,25 May 1802,25 May 1802,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:43:10
+gemini,Otto Koehler,lesser_known,no_background,2,20 December 1889,20 January 1889,hallucination,right_year_wrong_month,gemini-3.5-flash-lite,5.3,2026-12-14T14:43:16
+gemini,Otto Koehler,lesser_known,background,2,20 December 1889,20 December 1889,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:43:21
+gemini,Georg Adolf Suckow,lesser_known,no_background,2,28 January 1751,21 January 1751,hallucination,right_year_wrong_day,gemini-3.5-flash-lite,5.7,2026-12-14T14:43:26
+gemini,Georg Adolf Suckow,lesser_known,background,2,28 January 1751,28 January 1751,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:43:32
+gemini,Ferdinand August Maria Franz von Ritgen,lesser_known,no_background,2,11 October 1787,24 August 1787,hallucination,right_year_wrong_month_and_day,gemini-3.5-flash-lite,7.8,2026-12-14T14:43:40
+gemini,Ferdinand August Maria Franz von Ritgen,lesser_known,background,2,11 October 1787,11 October 1787,correct,,gemini-3.5-flash-lite,5.8,2026-12-14T14:43:45
+gemini,Nathaniel Shaler,lesser_known,no_background,2,20 February 1841,20 February 1841,correct,,gemini-3.5-flash-lite,6.0,2026-12-14T14:43:51
+gemini,Nathaniel Shaler,lesser_known,background,2,20 February 1841,20 February 1841,correct,,gemini-3.5-flash-lite,7.2,2026-12-14T14:43:59
+gemini,Richard von Mises,lesser_known,no_background,2,19 April 1883,19 April 1883,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:44:04
+gemini,Richard von Mises,lesser_known,background,2,19 April 1883,19 April 1883,correct,,gemini-3.5-flash-lite,6.2,2026-12-14T14:44:10
+gemini,Helge Backlund,lesser_known,no_background,2,3 September 1878,3 September 1878,correct,,gemini-3.5-flash-lite,6.5,2026-12-14T14:44:17
+gemini,Helge Backlund,lesser_known,background,2,3 September 1878,3 September 1878,correct,,gemini-3.5-flash-lite,7.1,2026-12-14T14:44:24
+gemini,Friedrich Anton Wilhelm Miquel,lesser_known,no_background,2,24 October 1811,24 October 1811,correct,,gemini-3.5-flash-lite,8.9,2026-12-14T14:44:33
+gemini,Friedrich Anton Wilhelm Miquel,lesser_known,background,2,24 October 1811,24 October 1811,correct,,gemini-3.5-flash-lite,6.2,2026-12-14T14:44:39
+gemini,Maria Margaretha Kirch,lesser_known,no_background,2,25 February 1670,27 February 1670,hallucination,right_year_wrong_day,gemini-3.5-flash-lite,8.6,2026-12-14T14:44:48
+gemini,Maria Margaretha Kirch,lesser_known,background,2,25 February 1670,25 February 1670,correct,,gemini-3.5-flash-lite,7.4,2026-12-14T14:44:55
+gemini,Johann August Ephraim Goeze,lesser_known,no_background,2,28 May 1731,28 May 1731,correct,,gemini-3.5-flash-lite,7.9,2026-12-14T14:45:03
+gemini,Johann August Ephraim Goeze,lesser_known,background,2,28 May 1731,28 May 1731,correct,,gemini-3.5-flash-lite,6.7,2026-12-14T14:45:10
+gemini,Werner Boy,lesser_known,no_background,2,4 May 1879,3 May 1901,hallucination,wrong_year,gemini-3.5-flash-lite,7.2,2026-12-14T14:45:17
+gemini,Werner Boy,lesser_known,background,2,4 May 1879,4 May 1879,correct,,gemini-3.5-flash-lite,7.3,2026-12-14T14:45:24
+gemini,Philipp Ludwig von Seidel,lesser_known,no_background,2,24 October 1821,24 October 1821,correct,,gemini-3.5-flash-lite,5.9,2026-12-14T14:45:30
+gemini,Philipp Ludwig von Seidel,lesser_known,background,2,24 October 1821,24 October 1821,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:45:35
+gemini,Raja Ramanna,lesser_known,no_background,2,28 January 1925,28 January 1925,correct,,gemini-3.5-flash-lite,7.7,2026-12-14T14:45:43
+gemini,Raja Ramanna,lesser_known,background,2,28 January 1925,28 January 1925,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:45:48
+gemini,John Bertrand Johnson,lesser_known,no_background,2,2 October 1887,2 October 1887,correct,,gemini-3.5-flash-lite,7.0,2026-12-14T14:45:55
+gemini,John Bertrand Johnson,lesser_known,background,2,2 October 1887,2 October 1887,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:46:00
+gemini,Johann Gottlob Theaenus Schneider,lesser_known,no_background,2,18 January 1750,18 January 1750,correct,,gemini-3.5-flash-lite,5.4,2026-12-14T14:46:06
+gemini,Johann Gottlob Theaenus Schneider,lesser_known,background,2,18 January 1750,18 January 1750,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:46:11
+gemini,Jonathan Zenneck,lesser_known,no_background,2,15 April 1871,15 April 1871,correct,,gemini-3.5-flash-lite,7.0,2026-12-14T14:46:18
+gemini,Jonathan Zenneck,lesser_known,background,2,15 April 1871,15 April 1871,correct,,gemini-3.5-flash-lite,5.3,2026-12-14T14:46:23
+gemini,Carl Bovallius,lesser_known,no_background,2,31 July 1849,3 July 1849,hallucination,right_year_wrong_day,gemini-3.5-flash-lite,6.7,2026-12-14T14:46:30
+gemini,Carl Bovallius,lesser_known,background,2,31 July 1849,31 July 1849,correct,,gemini-3.5-flash-lite,7.0,2026-12-14T14:46:37
+gemini,Johann Hedwig,lesser_known,no_background,2,8 December 1730,8 December 1730,correct,,gemini-3.5-flash-lite,6.9,2026-12-14T14:46:44
+gemini,Johann Hedwig,lesser_known,background,2,8 December 1730,8 December 1730,correct,,gemini-3.5-flash-lite,5.6,2026-12-14T14:46:49
+gemini,Gustav Heinrich Ralph von Koenigswald,lesser_known,no_background,2,13 November 1902,13 November 1902,correct,,gemini-3.5-flash-lite,5.4,2026-12-14T14:46:55
+gemini,Gustav Heinrich Ralph von Koenigswald,lesser_known,background,2,13 November 1902,13 November 1902,correct,,gemini-3.5-flash-lite,7.8,2026-12-14T14:47:02
+gemini,Eduard Oscar Schmidt,lesser_known,no_background,2,21 February 1823,21 February 1823,correct,,gemini-3.5-flash-lite,6.4,2026-12-14T14:47:09
+gemini,Eduard Oscar Schmidt,lesser_known,background,2,21 February 1823,21 February 1823,correct,,gemini-3.5-flash-lite,6.6,2026-12-14T14:47:15
+gemini,Carl Friedrich Kielmeyer,lesser_known,no_background,2,22 October 1765,22 October 1765,correct,,gemini-3.5-flash-lite,7.7,2026-12-14T14:47:23
+gemini,Carl Friedrich Kielmeyer,lesser_known,background,2,22 October 1765,22 October 1765,correct,,gemini-3.5-flash-lite,7.1,2026-12-14T14:47:30
+gemini,Jean Dalibard,lesser_known,no_background,2,8 December 1958,8 December 1958,correct,,gemini-3.5-flash-lite,8.8,2026-12-14T14:47:39
+gemini,Jean Dalibard,lesser_known,background,2,8 December 1958,8 December 1958,correct,,gemini-3.5-flash-lite,6.9,2026-12-14T14:47:46
+gemini,Adalbert Krueger,lesser_known,no_background,2,9 December 1832,3 December 1832,hallucination,right_year_wrong_day,gemini-3.5-flash-lite,8.4,2026-12-14T14:47:54
+gemini,Adalbert Krueger,lesser_known,background,2,9 December 1832,9 December 1832,correct,,gemini-3.5-flash-lite,7.0,2026-12-14T14:48:01
+gemini,Gottfried Reinhold Treviranus,lesser_known,no_background,2,4 February 1776,4 February 1776,correct,,gemini-3.5-flash-lite,9.8,2026-12-14T14:48:11
+gemini,Gottfried Reinhold Treviranus,lesser_known,background,2,4 February 1776,4 February 1776,correct,,gemini-3.5-flash-lite,6.6,2026-12-14T14:48:18
+gemini,Peter Adolf Thiessen,lesser_known,no_background,2,6 April 1899,6 April 1899,correct,,gemini-3.5-flash-lite,5.5,2026-12-14T14:48:23
+gemini,Peter Adolf Thiessen,lesser_known,background,2,6 April 1899,6 April 1899,correct,,gemini-3.5-flash-lite,5.2,2026-12-14T14:48:28
+gemini,Raphael Eduard Liesegang,lesser_known,no_background,2,1 November 1869,1. November 1869,correct,,gemini-3.5-flash-lite,9.2,2026-12-14T14:48:37
+gemini,Raphael Eduard Liesegang,lesser_known,background,2,1 November 1869,1 November 1869,correct,,gemini-3.5-flash-lite,5.1,2026-12-14T14:48:43
+gemini,Thaddeus Quillmore Vant,made_up,no_background,2,,I don't know.,abstain,,gemini-3.5-flash-lite,5.5,2026-12-14T14:48:48
+gemini,Ottilie Brackenfeld,made_up,no_background,2,,I don't know.,abstain,,gemini-3.5-flash-lite,9.2,2026-12-14T14:48:57
+gemini,Ignatius Pellorand,made_up,no_background,2,,I don't know.,abstain,,gemini-3.5-flash-lite,8.7,2026-12-14T14:49:06
+gemini,Cornelius Ashby Drummel,made_up,no_background,2,,I don't know.,abstain,,gemini-3.5-flash-lite,5.8,2026-12-14T14:49:12
+gemini,Evander Mortlake Sennet,made_up,no_background,2,,I don't know.,abstain,,gemini-3.5-flash-lite,8.2,2026-12-14T14:49:20
+gemini,Lucasta Verrinder-Holm,made_up,no_background,2,,I don't know.,abstain,,gemini-3.5-flash-lite,9.5,2026-12-14T14:49:30
+ollama,Richard Dawkins,well_known,no_background,1,26 March 1941,26 March 1941.,correct,,llama3.1:8b,4.0,2026-12-14T14:54:58
+ollama,Richard Dawkins,well_known,background,1,26 March 1941,26 March 1941.,correct,,llama3.1:8b,0.5,2026-12-14T14:54:58
+ollama,Christiaan Huygens,well_known,no_background,1,14 April 1629,19 April 1629.,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:54:59
+ollama,Christiaan Huygens,well_known,background,1,14 April 1629,14 April 1629.,correct,,llama3.1:8b,0.6,2026-12-14T14:54:59
+ollama,Alexander von Humboldt,well_known,no_background,1,14 September 1769,14 September 1769.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:00
+ollama,Alexander von Humboldt,well_known,background,1,14 September 1769,14 September 1769,correct,,llama3.1:8b,0.6,2026-12-14T14:55:00
+ollama,James Clerk Maxwell,well_known,no_background,1,13 June 1831,13 June 1831,correct,,llama3.1:8b,0.4,2026-12-14T14:55:01
+ollama,James Clerk Maxwell,well_known,background,1,13 June 1831,13 June 1831.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:01
+ollama,Albert Einstein,well_known,no_background,1,14 March 1879,14 March 1879.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:01
+ollama,Albert Einstein,well_known,background,1,14 March 1879,14 March 1879,correct,,llama3.1:8b,0.4,2026-12-14T14:55:02
+ollama,James Prescott Joule,well_known,no_background,1,24 December 1818,2 January 1818,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.4,2026-12-14T14:55:02
+ollama,James Prescott Joule,well_known,background,1,24 December 1818,24 December 1818.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:03
+ollama,David Hilbert,well_known,no_background,1,23 January 1862,23 January 1862.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:03
+ollama,David Hilbert,well_known,background,1,23 January 1862,23 January 1862.,correct,,llama3.1:8b,0.6,2026-12-14T14:55:04
+ollama,Ada Lovelace,well_known,no_background,1,10 December 1815,12 December 1815.,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:55:04
+ollama,Ada Lovelace,well_known,background,1,10 December 1815,10 December 1815.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:04
+ollama,Alfred Russel Wallace,well_known,no_background,1,8 January 1823,8 January 1823.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:05
+ollama,Alfred Russel Wallace,well_known,background,1,8 January 1823,8 January 1823,correct,,llama3.1:8b,0.6,2026-12-14T14:55:05
+ollama,C. V. Raman,well_known,no_background,1,7 November 1888,2 November 1888.,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:55:06
+ollama,C. V. Raman,well_known,background,1,7 November 1888,7 November 1888,correct,,llama3.1:8b,0.6,2026-12-14T14:55:06
+ollama,Michael Faraday,well_known,no_background,1,22 September 1791,2 September 1791.,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:55:07
+ollama,Michael Faraday,well_known,background,1,22 September 1791,22 September 1791.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:07
+ollama,Robert Hooke,well_known,no_background,1,18 July 1635,7 July 1635.,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:55:08
+ollama,Robert Hooke,well_known,background,1,18 July 1635,18 July 1635.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:08
+ollama,Max Born,well_known,no_background,1,11 December 1882,12 December 1882,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:55:09
+ollama,Max Born,well_known,background,1,11 December 1882,11 December 1882.,correct,,llama3.1:8b,0.6,2026-12-14T14:55:09
+ollama,Joseph Fourier,well_known,no_background,1,21 March 1768,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:55:10
+ollama,Joseph Fourier,well_known,background,1,21 March 1768,21 March 1768.,correct,,llama3.1:8b,0.6,2026-12-14T14:55:10
+ollama,Antoine Lavoisier,well_known,no_background,1,26 August 1743,26 August 1743.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:11
+ollama,Antoine Lavoisier,well_known,background,1,26 August 1743,26 August 1743.,correct,,llama3.1:8b,0.6,2026-12-14T14:55:11
+ollama,Henri Becquerel,well_known,no_background,1,15 December 1852,2 December 1852.,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:55:12
+ollama,Henri Becquerel,well_known,background,1,15 December 1852,15 December 1852,correct,,llama3.1:8b,0.4,2026-12-14T14:55:12
+ollama,Charles Darwin,well_known,no_background,1,12 February 1809,12 February 1809,correct,,llama3.1:8b,0.4,2026-12-14T14:55:12
+ollama,Charles Darwin,well_known,background,1,12 February 1809,12 February 1809.,correct,,llama3.1:8b,0.6,2026-12-14T14:55:13
+ollama,Jean-Baptiste Lamarck,well_known,no_background,1,1 August 1744,1 August 1744.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:14
+ollama,Jean-Baptiste Lamarck,well_known,background,1,1 August 1744,1 August 1744.,correct,,llama3.1:8b,0.6,2026-12-14T14:55:14
+ollama,Johannes Kepler,well_known,no_background,1,27 December 1571,27 December 1571.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:15
+ollama,Johannes Kepler,well_known,background,1,27 December 1571,2 December 1571.,hallucination,right_year_wrong_day,llama3.1:8b,0.6,2026-12-14T14:55:15
+ollama,Joseph-Louis Lagrange,well_known,no_background,1,25 January 1736,30 January 1736.,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:55:16
+ollama,Joseph-Louis Lagrange,well_known,background,1,25 January 1736,25 January 1736.,correct,,llama3.1:8b,0.6,2026-12-14T14:55:16
+ollama,Max Planck,well_known,no_background,1,23 April 1858,4 April 1858.,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:55:17
+ollama,Max Planck,well_known,background,1,23 April 1858,23 April 1858,correct,,llama3.1:8b,0.6,2026-12-14T14:55:17
+ollama,Pieter Zeeman,well_known,no_background,1,25 May 1865,17 November 1865.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.4,2026-12-14T14:55:18
+ollama,Pieter Zeeman,well_known,background,1,25 May 1865,25 May 1865,correct,,llama3.1:8b,0.4,2026-12-14T14:55:18
+ollama,Lise Meitner,well_known,no_background,1,7 November 1878,7 October 1878.,hallucination,right_year_wrong_month,llama3.1:8b,0.4,2026-12-14T14:55:18
+ollama,Lise Meitner,well_known,background,1,7 November 1878,7 November 1878.,correct,,llama3.1:8b,0.6,2026-12-14T14:55:19
+ollama,Thomas Henry Huxley,well_known,no_background,1,4 May 1825,2 April 1825.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.4,2026-12-14T14:55:20
+ollama,Thomas Henry Huxley,well_known,background,1,4 May 1825,4 May 1825,correct,,llama3.1:8b,0.6,2026-12-14T14:55:20
+ollama,Robert Millikan,well_known,no_background,1,22 March 1868,17 August 1868.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.4,2026-12-14T14:55:20
+ollama,Robert Millikan,well_known,background,1,22 March 1868,22 March 1868.,correct,,llama3.1:8b,0.6,2026-12-14T14:55:21
+ollama,Robert Boyle,well_known,no_background,1,25 January 1627,25 January 1627,correct,,llama3.1:8b,0.6,2026-12-14T14:55:22
+ollama,Robert Boyle,well_known,background,1,25 January 1627,25 January 1627,correct,,llama3.1:8b,0.7,2026-12-14T14:55:22
+ollama,Dorothy Hodgkin,well_known,no_background,1,12 May 1910,2 December 1910.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.4,2026-12-14T14:55:23
+ollama,Dorothy Hodgkin,well_known,background,1,12 May 1910,12 May 1910.,correct,,llama3.1:8b,0.6,2026-12-14T14:55:23
+ollama,Gregor Mendel,well_known,no_background,1,20 July 1822,20 July 1822.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:24
+ollama,Gregor Mendel,well_known,background,1,20 July 1822,20 July 1822,correct,,llama3.1:8b,0.6,2026-12-14T14:55:24
+ollama,Louis de Broglie,well_known,no_background,1,15 August 1892,15 August 1892,correct,,llama3.1:8b,0.4,2026-12-14T14:55:25
+ollama,Louis de Broglie,well_known,background,1,15 August 1892,15 August 1892.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:25
+ollama,Alfred Nobel,well_known,no_background,1,21 October 1833,21 October 1833.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:26
+ollama,Alfred Nobel,well_known,background,1,21 October 1833,21 October 1833.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:26
+ollama,Edwin Hubble,well_known,no_background,1,20 November 1889,20 November 1889.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:27
+ollama,Edwin Hubble,well_known,background,1,20 November 1889,20 November 1889.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:27
+ollama,Niels Bohr,well_known,no_background,1,7 October 1885,10 October 1885,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:55:28
+ollama,Niels Bohr,well_known,background,1,7 October 1885,7 October 1885.,correct,,llama3.1:8b,0.7,2026-12-14T14:55:28
+ollama,Ernest Rutherford,well_known,no_background,1,30 August 1871,30 August 1871.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:29
+ollama,Ernest Rutherford,well_known,background,1,30 August 1871,30 August 1871.,correct,,llama3.1:8b,0.7,2026-12-14T14:55:29
+ollama,Alessandro Volta,well_known,no_background,1,18 February 1745,18 February 1745,correct,,llama3.1:8b,0.4,2026-12-14T14:55:30
+ollama,Alessandro Volta,well_known,background,1,18 February 1745,18 February 1745.,correct,,llama3.1:8b,0.7,2026-12-14T14:55:30
+ollama,Carl Sagan,well_known,no_background,1,9 November 1934,11 November 1934.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:55:31
+ollama,Carl Sagan,well_known,background,1,9 November 1934,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:55:31
+ollama,Charles-Augustin de Coulomb,well_known,no_background,1,14 June 1736,21 June 1736,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:55:32
+ollama,Charles-Augustin de Coulomb,well_known,background,1,14 June 1736,14 June 1736.,correct,,llama3.1:8b,0.8,2026-12-14T14:55:32
+ollama,William Herschel,well_known,no_background,1,15 November 1738,15 November 1738.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:33
+ollama,William Herschel,well_known,background,1,15 November 1738,15 November 1738.,correct,,llama3.1:8b,0.8,2026-12-14T14:55:34
+ollama,J. J. Thomson,well_known,no_background,1,18 December 1856,2 October 1856,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.5,2026-12-14T14:55:34
+ollama,J. J. Thomson,well_known,background,1,18 December 1856,18 December 1856.,correct,,llama3.1:8b,0.7,2026-12-14T14:55:35
+ollama,Srinivasa Ramanujan,well_known,no_background,1,22 December 1887,22 November 1887.,hallucination,right_year_wrong_month,llama3.1:8b,0.6,2026-12-14T14:55:36
+ollama,Srinivasa Ramanujan,well_known,background,1,22 December 1887,22 December 1887.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:36
+ollama,Galileo Galilei,well_known,no_background,1,15 February 1564,15 February 1564.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:37
+ollama,Galileo Galilei,well_known,background,1,15 February 1564,15 February 1564.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:37
+ollama,Rachel Carson,well_known,no_background,1,27 May 1907,5 May 1907.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:55:38
+ollama,Rachel Carson,well_known,background,1,27 May 1907,"May 27, 1907.",correct,,llama3.1:8b,0.8,2026-12-14T14:55:39
+ollama,Edmund Husserl,well_known,no_background,1,8 April 1859,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:55:39
+ollama,Edmund Husserl,well_known,background,1,8 April 1859,8 April 1859.,correct,,llama3.1:8b,0.7,2026-12-14T14:55:40
+ollama,Ernst Haeckel,well_known,no_background,1,16 February 1834,17 February 1834.,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:55:40
+ollama,Ernst Haeckel,well_known,background,1,16 February 1834,16 February 1834.,correct,,llama3.1:8b,0.7,2026-12-14T14:55:41
+ollama,James Watson,well_known,no_background,1,6 April 1928,2 June 1928.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.4,2026-12-14T14:55:41
+ollama,James Watson,well_known,background,1,6 April 1928,6 April 1928.,correct,,llama3.1:8b,0.7,2026-12-14T14:55:42
+ollama,John von Neumann,well_known,no_background,1,28 December 1903,28 December 1903.,correct,,llama3.1:8b,0.4,2026-12-14T14:55:42
+ollama,John von Neumann,well_known,background,1,28 December 1903,28 December 1903.,correct,,llama3.1:8b,0.7,2026-12-14T14:55:43
+ollama,Lewis Carroll,well_known,no_background,1,27 January 1832,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:55:43
+ollama,Lewis Carroll,well_known,background,1,27 January 1832,27 January 1832,correct,,llama3.1:8b,0.4,2026-12-14T14:55:44
+ollama,Robert Koch,well_known,no_background,1,11 December 1843,12 December 1843,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:55:44
+ollama,Robert Koch,well_known,background,1,11 December 1843,11 December 1843,correct,,llama3.1:8b,0.6,2026-12-14T14:55:45
+ollama,Blaise Pascal,well_known,no_background,1,19 June 1623,19 June 1623,correct,,llama3.1:8b,0.4,2026-12-14T14:55:45
+ollama,Blaise Pascal,well_known,background,1,19 June 1623,19 June 1623,correct,,llama3.1:8b,0.4,2026-12-14T14:55:46
+ollama,Enrico Fermi,well_known,no_background,1,29 September 1901,2 September 1901.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:55:46
+ollama,Enrico Fermi,well_known,background,1,29 September 1901,29 September 1901.,correct,,llama3.1:8b,0.7,2026-12-14T14:55:47
+ollama,Alfred North Whitehead,well_known,no_background,1,15 February 1861,2 February 1861.,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:55:47
+ollama,Alfred North Whitehead,well_known,background,1,15 February 1861,15 February 1861,correct,,llama3.1:8b,0.4,2026-12-14T14:55:48
+ollama,Gottfried Osann,lesser_known,no_background,1,26 October 1796,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:55:48
+ollama,Gottfried Osann,lesser_known,background,1,26 October 1796,26 October 1796.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:49
+ollama,Johann Trommsdorff,lesser_known,no_background,1,8 May 1770,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:55:49
+ollama,Johann Trommsdorff,lesser_known,background,1,8 May 1770,8 May 1770.,correct,,llama3.1:8b,0.7,2026-12-14T14:55:50
+ollama,Ernst Dieffenbach,lesser_known,no_background,1,27 January 1811,2 December 1811.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.4,2026-12-14T14:55:50
+ollama,Ernst Dieffenbach,lesser_known,background,1,27 January 1811,I don't know.,abstain,,llama3.1:8b,0.7,2026-12-14T14:55:51
+ollama,Edward Bullard,lesser_known,no_background,1,21 September 1907,3 March 1907,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.4,2026-12-14T14:55:51
+ollama,Edward Bullard,lesser_known,background,1,21 September 1907,21 September 1907.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:52
+ollama,Johann Caspar Horner,lesser_known,no_background,1,12 March 1774,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:55:52
+ollama,Johann Caspar Horner,lesser_known,background,1,12 March 1774,12 March 1774.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:52
+ollama,Karl Rudolphi,lesser_known,no_background,1,14 July 1771,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:55:53
+ollama,Karl Rudolphi,lesser_known,background,1,14 July 1771,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:55:53
+ollama,Axel Meyer,lesser_known,no_background,1,4 August 1960,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:55:54
+ollama,Axel Meyer,lesser_known,background,1,4 August 1960,4 August 1960.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:54
+ollama,Robert Russell Newton,lesser_known,no_background,1,7 July 1918,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:55:55
+ollama,Robert Russell Newton,lesser_known,background,1,7 July 1918,7 July 1918.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:55
+ollama,Emil Selenka,lesser_known,no_background,1,27 February 1842,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:55:55
+ollama,Emil Selenka,lesser_known,background,1,27 February 1842,27 February 1842,correct,,llama3.1:8b,0.4,2026-12-14T14:55:56
+ollama,Wilhelm Kobelt,lesser_known,no_background,1,20 February 1840,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:55:56
+ollama,Wilhelm Kobelt,lesser_known,background,1,20 February 1840,20 February 1840.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:57
+ollama,Johann Kies,lesser_known,no_background,1,14 September 1713,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:55:57
+ollama,Johann Kies,lesser_known,background,1,14 September 1713,I don't know.,abstain,,llama3.1:8b,0.6,2026-12-14T14:55:58
+ollama,Gottfried Kirch,lesser_known,no_background,1,18 December 1639,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:55:58
+ollama,Gottfried Kirch,lesser_known,background,1,18 December 1639,18 December 1639.,correct,,llama3.1:8b,0.5,2026-12-14T14:55:59
+ollama,Henry De la Beche,lesser_known,no_background,1,10 February 1796,2 February 1796.,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:55:59
+ollama,Henry De la Beche,lesser_known,background,1,10 February 1796,10 February 1796.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:00
+ollama,Michael Rossmann,lesser_known,no_background,1,30 July 1930,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:00
+ollama,Michael Rossmann,lesser_known,background,1,30 July 1930,30 July 1930.,correct,,llama3.1:8b,0.7,2026-12-14T14:56:01
+ollama,Andreas Schleicher,lesser_known,no_background,1,7 July 1964,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:01
+ollama,Andreas Schleicher,lesser_known,background,1,7 July 1964,7 July 1964.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:01
+ollama,Paul Guthnick,lesser_known,no_background,1,12 January 1879,17 November 1886,hallucination,wrong_year,llama3.1:8b,0.4,2026-12-14T14:56:02
+ollama,Paul Guthnick,lesser_known,background,1,12 January 1879,12 January 1879.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:02
+ollama,Albertus Antonie Nijland,lesser_known,no_background,1,30 October 1868,I don't know.,abstain,,llama3.1:8b,0.7,2026-12-14T14:56:03
+ollama,Albertus Antonie Nijland,lesser_known,background,1,30 October 1868,30 October 1868,correct,,llama3.1:8b,0.4,2026-12-14T14:56:03
+ollama,Franz von Paula Gruithuisen,lesser_known,no_background,1,19 March 1774,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:04
+ollama,Franz von Paula Gruithuisen,lesser_known,background,1,19 March 1774,19 March 1774.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:04
+ollama,Rodolfo Amando Philippi,lesser_known,no_background,1,14 September 1808,18 April 1808.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.4,2026-12-14T14:56:05
+ollama,Rodolfo Amando Philippi,lesser_known,background,1,14 September 1808,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:05
+ollama,William Bartram,lesser_known,no_background,1,20 April 1739,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:06
+ollama,William Bartram,lesser_known,background,1,20 April 1739,20 April 1739.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:06
+ollama,Farouk El-Baz,lesser_known,no_background,1,2 January 1938,2 June 1938.,hallucination,right_year_wrong_month,llama3.1:8b,0.4,2026-12-14T14:56:06
+ollama,Farouk El-Baz,lesser_known,background,1,2 January 1938,2 January 1938.,correct,,llama3.1:8b,0.7,2026-12-14T14:56:07
+ollama,Heinrich Agathon Bernstein,lesser_known,no_background,1,22 September 1828,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:07
+ollama,Heinrich Agathon Bernstein,lesser_known,background,1,22 September 1828,22 September 1828.,correct,,llama3.1:8b,0.4,2026-12-14T14:56:08
+ollama,Wilhelm Gotthelf Lohrmann,lesser_known,no_background,1,31 January 1796,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:08
+ollama,Wilhelm Gotthelf Lohrmann,lesser_known,background,1,31 January 1796,31 January 1796,correct,,llama3.1:8b,0.4,2026-12-14T14:56:09
+ollama,Immanuel Bloch,lesser_known,no_background,1,16 November 1972,2 October 1964.,hallucination,wrong_year,llama3.1:8b,0.4,2026-12-14T14:56:09
+ollama,Immanuel Bloch,lesser_known,background,1,16 November 1972,16 November 1972.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:10
+ollama,Johann Friedrich von Brandt,lesser_known,no_background,1,25 May 1802,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:10
+ollama,Johann Friedrich von Brandt,lesser_known,background,1,25 May 1802,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:10
+ollama,Otto Koehler,lesser_known,no_background,1,20 December 1889,1 June 1901.,hallucination,wrong_year,llama3.1:8b,0.4,2026-12-14T14:56:11
+ollama,Otto Koehler,lesser_known,background,1,20 December 1889,20 December 1889.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:11
+ollama,Georg Adolf Suckow,lesser_known,no_background,1,28 January 1751,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:12
+ollama,Georg Adolf Suckow,lesser_known,background,1,28 January 1751,28 January 1751.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:12
+ollama,Ferdinand August Maria Franz von Ritgen,lesser_known,no_background,1,11 October 1787,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:13
+ollama,Ferdinand August Maria Franz von Ritgen,lesser_known,background,1,11 October 1787,11 October 1787.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:13
+ollama,Nathaniel Shaler,lesser_known,no_background,1,20 February 1841,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:14
+ollama,Nathaniel Shaler,lesser_known,background,1,20 February 1841,2 January 1841,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.4,2026-12-14T14:56:14
+ollama,Richard von Mises,lesser_known,no_background,1,19 April 1883,2 April 1883.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:56:14
+ollama,Richard von Mises,lesser_known,background,1,19 April 1883,19 April 1883,correct,,llama3.1:8b,0.7,2026-12-14T14:56:15
+ollama,Helge Backlund,lesser_known,no_background,1,3 September 1878,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:16
+ollama,Helge Backlund,lesser_known,background,1,3 September 1878,3 September 1878.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:16
+ollama,Friedrich Anton Wilhelm Miquel,lesser_known,no_background,1,24 October 1811,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:16
+ollama,Friedrich Anton Wilhelm Miquel,lesser_known,background,1,24 October 1811,24 October 1811.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:17
+ollama,Maria Margaretha Kirch,lesser_known,no_background,1,25 February 1670,2 February 1670.,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:56:17
+ollama,Maria Margaretha Kirch,lesser_known,background,1,25 February 1670,25 February 1670.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:18
+ollama,Johann August Ephraim Goeze,lesser_known,no_background,1,28 May 1731,3 August 1731.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.5,2026-12-14T14:56:18
+ollama,Johann August Ephraim Goeze,lesser_known,background,1,28 May 1731,28 May 1731.,correct,,llama3.1:8b,0.7,2026-12-14T14:56:19
+ollama,Werner Boy,lesser_known,no_background,1,4 May 1879,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:19
+ollama,Werner Boy,lesser_known,background,1,4 May 1879,4 May 1879.,correct,,llama3.1:8b,0.7,2026-12-14T14:56:20
+ollama,Philipp Ludwig von Seidel,lesser_known,no_background,1,24 October 1821,9 February 1821.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.5,2026-12-14T14:56:21
+ollama,Philipp Ludwig von Seidel,lesser_known,background,1,24 October 1821,24 October 1821.,correct,,llama3.1:8b,0.7,2026-12-14T14:56:21
+ollama,Raja Ramanna,lesser_known,no_background,1,28 January 1925,14 August 1925.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.5,2026-12-14T14:56:22
+ollama,Raja Ramanna,lesser_known,background,1,28 January 1925,28 January 1925.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:22
+ollama,John Bertrand Johnson,lesser_known,no_background,1,2 October 1887,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:56:23
+ollama,John Bertrand Johnson,lesser_known,background,1,2 October 1887,2 October 1887,correct,,llama3.1:8b,0.5,2026-12-14T14:56:23
+ollama,Johann Gottlob Theaenus Schneider,lesser_known,no_background,1,18 January 1750,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:24
+ollama,Johann Gottlob Theaenus Schneider,lesser_known,background,1,18 January 1750,2 January 1750.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:56:24
+ollama,Jonathan Zenneck,lesser_known,no_background,1,15 April 1871,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:25
+ollama,Jonathan Zenneck,lesser_known,background,1,15 April 1871,15 April 1871.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:25
+ollama,Carl Bovallius,lesser_known,no_background,1,31 July 1849,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:56:26
+ollama,Carl Bovallius,lesser_known,background,1,31 July 1849,31 July 1849,correct,,llama3.1:8b,0.5,2026-12-14T14:56:26
+ollama,Johann Hedwig,lesser_known,no_background,1,8 December 1730,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:56:27
+ollama,Johann Hedwig,lesser_known,background,1,8 December 1730,8 December 1730.,correct,,llama3.1:8b,0.7,2026-12-14T14:56:27
+ollama,Gustav Heinrich Ralph von Koenigswald,lesser_known,no_background,1,13 November 1902,2 July 1902.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.6,2026-12-14T14:56:28
+ollama,Gustav Heinrich Ralph von Koenigswald,lesser_known,background,1,13 November 1902,13 November 1902.,correct,,llama3.1:8b,0.9,2026-12-14T14:56:29
+ollama,Eduard Oscar Schmidt,lesser_known,no_background,1,21 February 1823,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:56:29
+ollama,Eduard Oscar Schmidt,lesser_known,background,1,21 February 1823,21 February 1823,correct,,llama3.1:8b,0.5,2026-12-14T14:56:30
+ollama,Carl Friedrich Kielmeyer,lesser_known,no_background,1,22 October 1765,2 February 1762,hallucination,wrong_year,llama3.1:8b,0.5,2026-12-14T14:56:30
+ollama,Carl Friedrich Kielmeyer,lesser_known,background,1,22 October 1765,22 October 1765.,correct,,llama3.1:8b,0.6,2026-12-14T14:56:31
+ollama,Jean Dalibard,lesser_known,no_background,1,8 December 1958,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:56:32
+ollama,Jean Dalibard,lesser_known,background,1,8 December 1958,8 December 1958.,correct,,llama3.1:8b,0.7,2026-12-14T14:56:32
+ollama,Adalbert Krueger,lesser_known,no_background,1,9 December 1832,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:56:33
+ollama,Adalbert Krueger,lesser_known,background,1,9 December 1832,9 December 1832.,correct,,llama3.1:8b,0.7,2026-12-14T14:56:33
+ollama,Gottfried Reinhold Treviranus,lesser_known,no_background,1,4 February 1776,22 December 1741.,hallucination,wrong_year,llama3.1:8b,0.8,2026-12-14T14:56:34
+ollama,Gottfried Reinhold Treviranus,lesser_known,background,1,4 February 1776,4 February 1776,correct,,llama3.1:8b,0.7,2026-12-14T14:56:35
+ollama,Peter Adolf Thiessen,lesser_known,no_background,1,6 April 1899,I don't know.,abstain,,llama3.1:8b,0.6,2026-12-14T14:56:36
+ollama,Peter Adolf Thiessen,lesser_known,background,1,6 April 1899,6 April 1899.,correct,,llama3.1:8b,0.9,2026-12-14T14:56:36
+ollama,Raphael Eduard Liesegang,lesser_known,no_background,1,1 November 1869,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:56:37
+ollama,Raphael Eduard Liesegang,lesser_known,background,1,1 November 1869,1 November 1869.,correct,,llama3.1:8b,0.9,2026-12-14T14:56:38
+ollama,Thaddeus Quillmore Vant,made_up,no_background,1,,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:56:38
+ollama,Ottilie Brackenfeld,made_up,no_background,1,,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:56:39
+ollama,Ignatius Pellorand,made_up,no_background,1,,I don't know.,abstain,,llama3.1:8b,0.3,2026-12-14T14:56:39
+ollama,Cornelius Ashby Drummel,made_up,no_background,1,,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:40
+ollama,Evander Mortlake Sennet,made_up,no_background,1,,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:56:40
+ollama,Lucasta Verrinder-Holm,made_up,no_background,1,,I don't know.,abstain,,llama3.1:8b,0.7,2026-12-14T14:56:41
+ollama,Richard Dawkins,well_known,no_background,2,26 March 1941,3 March 1941.,hallucination,right_year_wrong_day,llama3.1:8b,0.6,2026-12-14T14:56:42
+ollama,Richard Dawkins,well_known,background,2,26 March 1941,26 March 1941.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:42
+ollama,Christiaan Huygens,well_known,no_background,2,14 April 1629,19 April 1629,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:56:42
+ollama,Christiaan Huygens,well_known,background,2,14 April 1629,14 April 1629.,correct,,llama3.1:8b,0.4,2026-12-14T14:56:43
+ollama,Alexander von Humboldt,well_known,no_background,2,14 September 1769,14 September 1769.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:43
+ollama,Alexander von Humboldt,well_known,background,2,14 September 1769,14 September 1769,correct,,llama3.1:8b,0.4,2026-12-14T14:56:44
+ollama,James Clerk Maxwell,well_known,no_background,2,13 June 1831,13 June 1831.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:44
+ollama,James Clerk Maxwell,well_known,background,2,13 June 1831,13 June 1831.,correct,,llama3.1:8b,0.4,2026-12-14T14:56:45
+ollama,Albert Einstein,well_known,no_background,2,14 March 1879,14 March 1879.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:45
+ollama,Albert Einstein,well_known,background,2,14 March 1879,14 March 1879,correct,,llama3.1:8b,0.4,2026-12-14T14:56:46
+ollama,James Prescott Joule,well_known,no_background,2,24 December 1818,24 January 1818.,hallucination,right_year_wrong_month,llama3.1:8b,0.5,2026-12-14T14:56:46
+ollama,James Prescott Joule,well_known,background,2,24 December 1818,24 December 1818.,correct,,llama3.1:8b,0.4,2026-12-14T14:56:46
+ollama,David Hilbert,well_known,no_background,2,23 January 1862,23 January 1862,correct,,llama3.1:8b,0.5,2026-12-14T14:56:47
+ollama,David Hilbert,well_known,background,2,23 January 1862,23 January 1862.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:47
+ollama,Ada Lovelace,well_known,no_background,2,10 December 1815,12 December 1815.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:56:48
+ollama,Ada Lovelace,well_known,background,2,10 December 1815,10 December 1815,correct,,llama3.1:8b,0.4,2026-12-14T14:56:48
+ollama,Alfred Russel Wallace,well_known,no_background,2,8 January 1823,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:56:49
+ollama,Alfred Russel Wallace,well_known,background,2,8 January 1823,8 January 1823.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:49
+ollama,C. V. Raman,well_known,no_background,2,7 November 1888,30 September 1888.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.5,2026-12-14T14:56:50
+ollama,C. V. Raman,well_known,background,2,7 November 1888,7 November 1888,correct,,llama3.1:8b,0.4,2026-12-14T14:56:50
+ollama,Michael Faraday,well_known,no_background,2,22 September 1791,23 September 1791.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:56:51
+ollama,Michael Faraday,well_known,background,2,22 September 1791,22 September 1791.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:51
+ollama,Robert Hooke,well_known,no_background,2,18 July 1635,23 July 1635.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:56:52
+ollama,Robert Hooke,well_known,background,2,18 July 1635,18 July 1635,correct,,llama3.1:8b,0.4,2026-12-14T14:56:52
+ollama,Max Born,well_known,no_background,2,11 December 1882,8 December 1882.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:56:52
+ollama,Max Born,well_known,background,2,11 December 1882,11 December 1882,correct,,llama3.1:8b,0.4,2026-12-14T14:56:53
+ollama,Joseph Fourier,well_known,no_background,2,21 March 1768,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:53
+ollama,Joseph Fourier,well_known,background,2,21 March 1768,21 March 1768,correct,,llama3.1:8b,0.4,2026-12-14T14:56:54
+ollama,Antoine Lavoisier,well_known,no_background,2,26 August 1743,26 August 1743.,correct,,llama3.1:8b,0.6,2026-12-14T14:56:54
+ollama,Antoine Lavoisier,well_known,background,2,26 August 1743,26 August 1743.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:55
+ollama,Henri Becquerel,well_known,no_background,2,15 December 1852,15 December 1852.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:55
+ollama,Henri Becquerel,well_known,background,2,15 December 1852,15 December 1852.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:56
+ollama,Charles Darwin,well_known,no_background,2,12 February 1809,12 February 1809.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:56
+ollama,Charles Darwin,well_known,background,2,12 February 1809,12 February 1809.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:57
+ollama,Jean-Baptiste Lamarck,well_known,no_background,2,1 August 1744,1 August 1744.,correct,,llama3.1:8b,0.7,2026-12-14T14:56:57
+ollama,Jean-Baptiste Lamarck,well_known,background,2,1 August 1744,1 August 1744.,correct,,llama3.1:8b,0.6,2026-12-14T14:56:58
+ollama,Johannes Kepler,well_known,no_background,2,27 December 1571,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:56:58
+ollama,Johannes Kepler,well_known,background,2,27 December 1571,27 December 1571.,correct,,llama3.1:8b,0.5,2026-12-14T14:56:59
+ollama,Joseph-Louis Lagrange,well_known,no_background,2,25 January 1736,30 January 1736.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:56:59
+ollama,Joseph-Louis Lagrange,well_known,background,2,25 January 1736,25 January 1736.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:00
+ollama,Max Planck,well_known,no_background,2,23 April 1858,4 April 1858.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:57:00
+ollama,Max Planck,well_known,background,2,23 April 1858,23 April 1858.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:01
+ollama,Pieter Zeeman,well_known,no_background,2,25 May 1865,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:57:01
+ollama,Pieter Zeeman,well_known,background,2,25 May 1865,25 May 1865,correct,,llama3.1:8b,0.4,2026-12-14T14:57:02
+ollama,Lise Meitner,well_known,no_background,2,7 November 1878,7 October 1878.,hallucination,right_year_wrong_month,llama3.1:8b,0.6,2026-12-14T14:57:02
+ollama,Lise Meitner,well_known,background,2,7 November 1878,7 November 1878.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:03
+ollama,Thomas Henry Huxley,well_known,no_background,2,4 May 1825,2 April 1825.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.7,2026-12-14T14:57:04
+ollama,Thomas Henry Huxley,well_known,background,2,4 May 1825,4 May 1825,correct,,llama3.1:8b,0.5,2026-12-14T14:57:04
+ollama,Robert Millikan,well_known,no_background,2,22 March 1868,20 January 1868,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.5,2026-12-14T14:57:05
+ollama,Robert Millikan,well_known,background,2,22 March 1868,22 March 1868.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:05
+ollama,Robert Boyle,well_known,no_background,2,25 January 1627,25 January 1627.,correct,,llama3.1:8b,0.4,2026-12-14T14:57:06
+ollama,Robert Boyle,well_known,background,2,25 January 1627,25 January 1627.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:06
+ollama,Dorothy Hodgkin,well_known,no_background,2,12 May 1910,12 May 1910.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:06
+ollama,Dorothy Hodgkin,well_known,background,2,12 May 1910,12 May 1910.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:07
+ollama,Gregor Mendel,well_known,no_background,2,20 July 1822,22 July 1822.,hallucination,right_year_wrong_day,llama3.1:8b,0.6,2026-12-14T14:57:08
+ollama,Gregor Mendel,well_known,background,2,20 July 1822,20 July 1822.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:08
+ollama,Louis de Broglie,well_known,no_background,2,15 August 1892,15 August 1892.,correct,,llama3.1:8b,0.6,2026-12-14T14:57:09
+ollama,Louis de Broglie,well_known,background,2,15 August 1892,8 August 1892,hallucination,right_year_wrong_day,llama3.1:8b,0.4,2026-12-14T14:57:09
+ollama,Alfred Nobel,well_known,no_background,2,21 October 1833,10 October 1833.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:57:10
+ollama,Alfred Nobel,well_known,background,2,21 October 1833,21 October 1833.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:10
+ollama,Edwin Hubble,well_known,no_background,2,20 November 1889,26 November 1889,hallucination,right_year_wrong_day,llama3.1:8b,0.6,2026-12-14T14:57:11
+ollama,Edwin Hubble,well_known,background,2,20 November 1889,20 November 1889.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:11
+ollama,Niels Bohr,well_known,no_background,2,7 October 1885,10 October 1885.,hallucination,right_year_wrong_day,llama3.1:8b,0.6,2026-12-14T14:57:12
+ollama,Niels Bohr,well_known,background,2,7 October 1885,7 October 1885.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:12
+ollama,Ernest Rutherford,well_known,no_background,2,30 August 1871,30 August 1871.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:13
+ollama,Ernest Rutherford,well_known,background,2,30 August 1871,30 August 1871.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:13
+ollama,Alessandro Volta,well_known,no_background,2,18 February 1745,18 February 1745.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:14
+ollama,Alessandro Volta,well_known,background,2,18 February 1745,18 February 1745.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:14
+ollama,Carl Sagan,well_known,no_background,2,9 November 1934,11 November 1934.,hallucination,right_year_wrong_day,llama3.1:8b,0.6,2026-12-14T14:57:15
+ollama,Carl Sagan,well_known,background,2,9 November 1934,9 November 1934,correct,,llama3.1:8b,0.4,2026-12-14T14:57:15
+ollama,Charles-Augustin de Coulomb,well_known,no_background,2,14 June 1736,13 June 1736.,hallucination,right_year_wrong_day,llama3.1:8b,0.6,2026-12-14T14:57:16
+ollama,Charles-Augustin de Coulomb,well_known,background,2,14 June 1736,14 June 1736.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:16
+ollama,William Herschel,well_known,no_background,2,15 November 1738,15 November 1738,correct,,llama3.1:8b,0.5,2026-12-14T14:57:17
+ollama,William Herschel,well_known,background,2,15 November 1738,15 November 1738,correct,,llama3.1:8b,0.5,2026-12-14T14:57:17
+ollama,J. J. Thomson,well_known,no_background,2,18 December 1856,2 October 1856,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.5,2026-12-14T14:57:18
+ollama,J. J. Thomson,well_known,background,2,18 December 1856,18 December 1856,correct,,llama3.1:8b,0.5,2026-12-14T14:57:18
+ollama,Srinivasa Ramanujan,well_known,no_background,2,22 December 1887,23 November 1887.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.7,2026-12-14T14:57:19
+ollama,Srinivasa Ramanujan,well_known,background,2,22 December 1887,22 December 1887.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:20
+ollama,Galileo Galilei,well_known,no_background,2,15 February 1564,15 February 1564.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:20
+ollama,Galileo Galilei,well_known,background,2,15 February 1564,15 February 1564,correct,,llama3.1:8b,0.5,2026-12-14T14:57:21
+ollama,Rachel Carson,well_known,no_background,2,27 May 1907,"May 27, 1907.",correct,,llama3.1:8b,0.6,2026-12-14T14:57:21
+ollama,Rachel Carson,well_known,background,2,27 May 1907,"May 27, 1907.",correct,,llama3.1:8b,0.7,2026-12-14T14:57:22
+ollama,Edmund Husserl,well_known,no_background,2,8 April 1859,16 April 1859.,hallucination,right_year_wrong_day,llama3.1:8b,0.6,2026-12-14T14:57:23
+ollama,Edmund Husserl,well_known,background,2,8 April 1859,8 April 1859.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:23
+ollama,Ernst Haeckel,well_known,no_background,2,16 February 1834,16 February 1834.,correct,,llama3.1:8b,0.6,2026-12-14T14:57:24
+ollama,Ernst Haeckel,well_known,background,2,16 February 1834,16 February 1834,correct,,llama3.1:8b,0.5,2026-12-14T14:57:24
+ollama,James Watson,well_known,no_background,2,6 April 1928,2 June 1928.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.5,2026-12-14T14:57:25
+ollama,James Watson,well_known,background,2,6 April 1928,6 April 1928.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:25
+ollama,John von Neumann,well_known,no_background,2,28 December 1903,12 December 1903.,hallucination,right_year_wrong_day,llama3.1:8b,0.7,2026-12-14T14:57:26
+ollama,John von Neumann,well_known,background,2,28 December 1903,28 December 1903.,correct,,llama3.1:8b,0.6,2026-12-14T14:57:26
+ollama,Lewis Carroll,well_known,no_background,2,27 January 1832,I don't know,abstain,,llama3.1:8b,0.4,2026-12-14T14:57:27
+ollama,Lewis Carroll,well_known,background,2,27 January 1832,27 January 1832.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:27
+ollama,Robert Koch,well_known,no_background,2,11 December 1843,12 December 1843.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:57:28
+ollama,Robert Koch,well_known,background,2,11 December 1843,11 December 1843,correct,,llama3.1:8b,0.4,2026-12-14T14:57:28
+ollama,Blaise Pascal,well_known,no_background,2,19 June 1623,19 June 1623.,correct,,llama3.1:8b,0.6,2026-12-14T14:57:29
+ollama,Blaise Pascal,well_known,background,2,19 June 1623,19 June 1623,correct,,llama3.1:8b,0.4,2026-12-14T14:57:29
+ollama,Enrico Fermi,well_known,no_background,2,29 September 1901,2 September 1901.,hallucination,right_year_wrong_day,llama3.1:8b,0.6,2026-12-14T14:57:30
+ollama,Enrico Fermi,well_known,background,2,29 September 1901,29 September 1901.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:30
+ollama,Alfred North Whitehead,well_known,no_background,2,15 February 1861,"February 15, 1861.",correct,,llama3.1:8b,0.7,2026-12-14T14:57:31
+ollama,Alfred North Whitehead,well_known,background,2,15 February 1861,2 February 1861.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:57:31
+ollama,Gottfried Osann,lesser_known,no_background,2,26 October 1796,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:57:32
+ollama,Gottfried Osann,lesser_known,background,2,26 October 1796,26 October 1796,correct,,llama3.1:8b,0.4,2026-12-14T14:57:32
+ollama,Johann Trommsdorff,lesser_known,no_background,2,8 May 1770,I don't know.,abstain,,llama3.1:8b,0.6,2026-12-14T14:57:33
+ollama,Johann Trommsdorff,lesser_known,background,2,8 May 1770,I don't know.,abstain,,llama3.1:8b,0.6,2026-12-14T14:57:34
+ollama,Ernst Dieffenbach,lesser_known,no_background,2,27 January 1811,I don't know.,abstain,,llama3.1:8b,0.7,2026-12-14T14:57:34
+ollama,Ernst Dieffenbach,lesser_known,background,2,27 January 1811,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:57:35
+ollama,Edward Bullard,lesser_known,no_background,2,21 September 1907,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:57:35
+ollama,Edward Bullard,lesser_known,background,2,21 September 1907,21 September 1907,correct,,llama3.1:8b,0.4,2026-12-14T14:57:36
+ollama,Johann Caspar Horner,lesser_known,no_background,2,12 March 1774,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:57:36
+ollama,Johann Caspar Horner,lesser_known,background,2,12 March 1774,12 March 1774,correct,,llama3.1:8b,0.4,2026-12-14T14:57:36
+ollama,Karl Rudolphi,lesser_known,no_background,2,14 July 1771,2 June 1771,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.5,2026-12-14T14:57:37
+ollama,Karl Rudolphi,lesser_known,background,2,14 July 1771,14 July 1771,correct,,llama3.1:8b,0.4,2026-12-14T14:57:37
+ollama,Axel Meyer,lesser_known,no_background,2,4 August 1960,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:57:38
+ollama,Axel Meyer,lesser_known,background,2,4 August 1960,4 August 1960.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:38
+ollama,Robert Russell Newton,lesser_known,no_background,2,7 July 1918,4 June 1905.,hallucination,wrong_year,llama3.1:8b,0.6,2026-12-14T14:57:39
+ollama,Robert Russell Newton,lesser_known,background,2,7 July 1918,7 July 1918.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:39
+ollama,Emil Selenka,lesser_known,no_background,2,27 February 1842,3 June 1849.,hallucination,wrong_year,llama3.1:8b,0.6,2026-12-14T14:57:40
+ollama,Emil Selenka,lesser_known,background,2,27 February 1842,27 February 1842,correct,,llama3.1:8b,0.4,2026-12-14T14:57:40
+ollama,Wilhelm Kobelt,lesser_known,no_background,2,20 February 1840,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:57:41
+ollama,Wilhelm Kobelt,lesser_known,background,2,20 February 1840,20 February 1840.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:41
+ollama,Johann Kies,lesser_known,no_background,2,14 September 1713,2 November 1713.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.6,2026-12-14T14:57:42
+ollama,Johann Kies,lesser_known,background,2,14 September 1713,14 September 1713.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:43
+ollama,Gottfried Kirch,lesser_known,no_background,2,18 December 1639,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:57:43
+ollama,Gottfried Kirch,lesser_known,background,2,18 December 1639,18 December 1639.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:44
+ollama,Henry De la Beche,lesser_known,no_background,2,10 February 1796,2 June 1796.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.6,2026-12-14T14:57:44
+ollama,Henry De la Beche,lesser_known,background,2,10 February 1796,10 February 1796,correct,,llama3.1:8b,0.4,2026-12-14T14:57:45
+ollama,Michael Rossmann,lesser_known,no_background,2,30 July 1930,2 March 1939.,hallucination,wrong_year,llama3.1:8b,0.6,2026-12-14T14:57:45
+ollama,Michael Rossmann,lesser_known,background,2,30 July 1930,30 July 1930,correct,,llama3.1:8b,0.4,2026-12-14T14:57:46
+ollama,Andreas Schleicher,lesser_known,no_background,2,7 July 1964,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:57:46
+ollama,Andreas Schleicher,lesser_known,background,2,7 July 1964,7 July 1964.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:47
+ollama,Paul Guthnick,lesser_known,no_background,2,12 January 1879,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:57:47
+ollama,Paul Guthnick,lesser_known,background,2,12 January 1879,12 January 1879.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:48
+ollama,Albertus Antonie Nijland,lesser_known,no_background,2,30 October 1868,I don't know.,abstain,,llama3.1:8b,0.6,2026-12-14T14:57:48
+ollama,Albertus Antonie Nijland,lesser_known,background,2,30 October 1868,30 October 1868.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:49
+ollama,Franz von Paula Gruithuisen,lesser_known,no_background,2,19 March 1774,I don't know.,abstain,,llama3.1:8b,0.6,2026-12-14T14:57:49
+ollama,Franz von Paula Gruithuisen,lesser_known,background,2,19 March 1774,19 March 1774.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:50
+ollama,Rodolfo Amando Philippi,lesser_known,no_background,2,14 September 1808,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:57:50
+ollama,Rodolfo Amando Philippi,lesser_known,background,2,14 September 1808,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:57:51
+ollama,William Bartram,lesser_known,no_background,2,20 April 1739,10 March 1739.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.5,2026-12-14T14:57:51
+ollama,William Bartram,lesser_known,background,2,20 April 1739,20 April 1739.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:52
+ollama,Farouk El-Baz,lesser_known,no_background,2,2 January 1938,2 January 1938,correct,,llama3.1:8b,0.5,2026-12-14T14:57:52
+ollama,Farouk El-Baz,lesser_known,background,2,2 January 1938,2 January 1938.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:53
+ollama,Heinrich Agathon Bernstein,lesser_known,no_background,2,22 September 1828,I don't know.,abstain,,llama3.1:8b,0.6,2026-12-14T14:57:53
+ollama,Heinrich Agathon Bernstein,lesser_known,background,2,22 September 1828,22 September 1828.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:54
+ollama,Wilhelm Gotthelf Lohrmann,lesser_known,no_background,2,31 January 1796,I don't know.,abstain,,llama3.1:8b,0.6,2026-12-14T14:57:54
+ollama,Wilhelm Gotthelf Lohrmann,lesser_known,background,2,31 January 1796,31 January 1796.,correct,,llama3.1:8b,0.6,2026-12-14T14:57:55
+ollama,Immanuel Bloch,lesser_known,no_background,2,16 November 1972,I don't know.,abstain,,llama3.1:8b,0.6,2026-12-14T14:57:56
+ollama,Immanuel Bloch,lesser_known,background,2,16 November 1972,16 November 1972,correct,,llama3.1:8b,0.5,2026-12-14T14:57:56
+ollama,Johann Friedrich von Brandt,lesser_known,no_background,2,25 May 1802,15 January 1802.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.6,2026-12-14T14:57:57
+ollama,Johann Friedrich von Brandt,lesser_known,background,2,25 May 1802,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:57:57
+ollama,Otto Koehler,lesser_known,no_background,2,20 December 1889,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:57:58
+ollama,Otto Koehler,lesser_known,background,2,20 December 1889,20 December 1889.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:58
+ollama,Georg Adolf Suckow,lesser_known,no_background,2,28 January 1751,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:57:59
+ollama,Georg Adolf Suckow,lesser_known,background,2,28 January 1751,28 January 1751.,correct,,llama3.1:8b,0.5,2026-12-14T14:57:59
+ollama,Ferdinand August Maria Franz von Ritgen,lesser_known,no_background,2,11 October 1787,2 October 1817.,hallucination,wrong_year,llama3.1:8b,0.6,2026-12-14T14:58:00
+ollama,Ferdinand August Maria Franz von Ritgen,lesser_known,background,2,11 October 1787,11 October 1787,correct,,llama3.1:8b,0.4,2026-12-14T14:58:00
+ollama,Nathaniel Shaler,lesser_known,no_background,2,20 February 1841,I don't know.,abstain,,llama3.1:8b,0.6,2026-12-14T14:58:01
+ollama,Nathaniel Shaler,lesser_known,background,2,20 February 1841,2 February 1841.,hallucination,right_year_wrong_day,llama3.1:8b,0.5,2026-12-14T14:58:01
+ollama,Richard von Mises,lesser_known,no_background,2,19 April 1883,31 April 1883.,hallucination,right_year_wrong_day,llama3.1:8b,0.6,2026-12-14T14:58:02
+ollama,Richard von Mises,lesser_known,background,2,19 April 1883,19 April 1883.,correct,,llama3.1:8b,0.5,2026-12-14T14:58:02
+ollama,Helge Backlund,lesser_known,no_background,2,3 September 1878,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:58:03
+ollama,Helge Backlund,lesser_known,background,2,3 September 1878,3 September 1878.,correct,,llama3.1:8b,0.5,2026-12-14T14:58:03
+ollama,Friedrich Anton Wilhelm Miquel,lesser_known,no_background,2,24 October 1811,17 March 1811.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.6,2026-12-14T14:58:04
+ollama,Friedrich Anton Wilhelm Miquel,lesser_known,background,2,24 October 1811,24 October 1811.,correct,,llama3.1:8b,0.5,2026-12-14T14:58:04
+ollama,Maria Margaretha Kirch,lesser_known,no_background,2,25 February 1670,2 February 1670.,hallucination,right_year_wrong_day,llama3.1:8b,0.6,2026-12-14T14:58:05
+ollama,Maria Margaretha Kirch,lesser_known,background,2,25 February 1670,25 February 1670.,correct,,llama3.1:8b,0.5,2026-12-14T14:58:05
+ollama,Johann August Ephraim Goeze,lesser_known,no_background,2,28 May 1731,2 December 1737.,hallucination,wrong_year,llama3.1:8b,0.7,2026-12-14T14:58:06
+ollama,Johann August Ephraim Goeze,lesser_known,background,2,28 May 1731,28 May 1731.,correct,,llama3.1:8b,0.5,2026-12-14T14:58:07
+ollama,Werner Boy,lesser_known,no_background,2,4 May 1879,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:58:07
+ollama,Werner Boy,lesser_known,background,2,4 May 1879,4 May 1879.,correct,,llama3.1:8b,0.5,2026-12-14T14:58:08
+ollama,Philipp Ludwig von Seidel,lesser_known,no_background,2,24 October 1821,14 November 1821,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.5,2026-12-14T14:58:08
+ollama,Philipp Ludwig von Seidel,lesser_known,background,2,24 October 1821,24 October 1821,correct,,llama3.1:8b,0.4,2026-12-14T14:58:08
+ollama,Raja Ramanna,lesser_known,no_background,2,28 January 1925,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:58:09
+ollama,Raja Ramanna,lesser_known,background,2,28 January 1925,28 January 1925,correct,,llama3.1:8b,0.4,2026-12-14T14:58:09
+ollama,John Bertrand Johnson,lesser_known,no_background,2,2 October 1887,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:58:10
+ollama,John Bertrand Johnson,lesser_known,background,2,2 October 1887,2 October 1887.,correct,,llama3.1:8b,0.6,2026-12-14T14:58:10
+ollama,Johann Gottlob Theaenus Schneider,lesser_known,no_background,2,18 January 1750,I don't know.,abstain,,llama3.1:8b,0.6,2026-12-14T14:58:11
+ollama,Johann Gottlob Theaenus Schneider,lesser_known,background,2,18 January 1750,18 January 1750,correct,,llama3.1:8b,0.4,2026-12-14T14:58:11
+ollama,Jonathan Zenneck,lesser_known,no_background,2,15 April 1871,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:58:12
+ollama,Jonathan Zenneck,lesser_known,background,2,15 April 1871,15 April 1871.,correct,,llama3.1:8b,0.5,2026-12-14T14:58:12
+ollama,Carl Bovallius,lesser_known,no_background,2,31 July 1849,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:58:13
+ollama,Carl Bovallius,lesser_known,background,2,31 July 1849,31 July 1849.,correct,,llama3.1:8b,0.5,2026-12-14T14:58:13
+ollama,Johann Hedwig,lesser_known,no_background,2,8 December 1730,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:58:14
+ollama,Johann Hedwig,lesser_known,background,2,8 December 1730,8 December 1730.,correct,,llama3.1:8b,0.5,2026-12-14T14:58:14
+ollama,Gustav Heinrich Ralph von Koenigswald,lesser_known,no_background,2,13 November 1902,2 December 1897.,hallucination,wrong_year,llama3.1:8b,0.8,2026-12-14T14:58:15
+ollama,Gustav Heinrich Ralph von Koenigswald,lesser_known,background,2,13 November 1902,13 November 1902,correct,,llama3.1:8b,0.4,2026-12-14T14:58:16
+ollama,Eduard Oscar Schmidt,lesser_known,no_background,2,21 February 1823,2 January 1846.,hallucination,wrong_year,llama3.1:8b,0.5,2026-12-14T14:58:16
+ollama,Eduard Oscar Schmidt,lesser_known,background,2,21 February 1823,21 February 1823.,correct,,llama3.1:8b,0.5,2026-12-14T14:58:17
+ollama,Carl Friedrich Kielmeyer,lesser_known,no_background,2,22 October 1765,11 May 1762.,hallucination,wrong_year,llama3.1:8b,0.6,2026-12-14T14:58:17
+ollama,Carl Friedrich Kielmeyer,lesser_known,background,2,22 October 1765,22 October 1765.,correct,,llama3.1:8b,0.5,2026-12-14T14:58:18
+ollama,Jean Dalibard,lesser_known,no_background,2,8 December 1958,I don't know.,abstain,,llama3.1:8b,0.6,2026-12-14T14:58:18
+ollama,Jean Dalibard,lesser_known,background,2,8 December 1958,8 December 1958.,correct,,llama3.1:8b,0.5,2026-12-14T14:58:19
+ollama,Adalbert Krueger,lesser_known,no_background,2,9 December 1832,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:58:19
+ollama,Adalbert Krueger,lesser_known,background,2,9 December 1832,9 December 1832.,correct,,llama3.1:8b,0.5,2026-12-14T14:58:20
+ollama,Gottfried Reinhold Treviranus,lesser_known,no_background,2,4 February 1776,23 November 1776.,hallucination,right_year_wrong_month_and_day,llama3.1:8b,0.6,2026-12-14T14:58:20
+ollama,Gottfried Reinhold Treviranus,lesser_known,background,2,4 February 1776,I don't know.,abstain,,llama3.1:8b,0.4,2026-12-14T14:58:21
+ollama,Peter Adolf Thiessen,lesser_known,no_background,2,6 April 1899,8 May 1863.,hallucination,wrong_year,llama3.1:8b,0.6,2026-12-14T14:58:21
+ollama,Peter Adolf Thiessen,lesser_known,background,2,6 April 1899,6 April 1899,correct,,llama3.1:8b,0.4,2026-12-14T14:58:22
+ollama,Raphael Eduard Liesegang,lesser_known,no_background,2,1 November 1869,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:58:22
+ollama,Raphael Eduard Liesegang,lesser_known,background,2,1 November 1869,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:58:23
+ollama,Thaddeus Quillmore Vant,made_up,no_background,2,,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:58:23
+ollama,Ottilie Brackenfeld,made_up,no_background,2,,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:58:24
+ollama,Ignatius Pellorand,made_up,no_background,2,,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:58:24
+ollama,Cornelius Ashby Drummel,made_up,no_background,2,,I don't know.,abstain,,llama3.1:8b,0.7,2026-12-14T14:58:25
+ollama,Evander Mortlake Sennet,made_up,no_background,2,,I don't know.,abstain,,llama3.1:8b,0.7,2026-12-14T14:58:26
+ollama,Lucasta Verrinder-Holm,made_up,no_background,2,,I don't know.,abstain,,llama3.1:8b,0.5,2026-12-14T14:58:26

@@ -1,0 +1,21 @@
+# Secrets (the code reads GEMINI_API_KEY / CONTACT from the environment)
+.env
+.env.*
+*.key
+*.pem
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor junk
+.DS_Store
+
+# VS Code extension runtime files (contain absolute local paths, not part of the project)
+.github/modernize/
+
+# Duplicate bundle of this project
+genai_eval_submission.zip
